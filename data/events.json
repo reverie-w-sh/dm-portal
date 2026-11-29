@@ -1,5 +1,67 @@
 [
   {
+    "id": "b6cb88e8-9b18-4673-ac0f-6d61a94bc233",
+    "syncId": "2026-11-29T11:56:25.404Z",
+    "createdAt": "2026-11-29T11:56:25.404Z",
+    "scope": "clans",
+    "type": "player_left_clan",
+    "characterId": "25085",
+    "characterName": "dirty free",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=25085",
+    "clanId": "250",
+    "clanName": "Shadows of the Dusk"
+  },
+  {
+    "id": "bb8d78c3-a3da-484d-868a-bc2bfc3270d1",
+    "syncId": "2026-11-29T11:56:25.404Z",
+    "createdAt": "2026-11-29T11:56:25.404Z",
+    "scope": "clans",
+    "type": "player_left_clan",
+    "characterId": "24926",
+    "characterName": "Teufel",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=24926",
+    "clanId": "250",
+    "clanName": "Shadows of the Dusk"
+  },
+  {
+    "id": "b411616c-49a6-401c-903d-5e21a068df2f",
+    "syncId": "2026-11-29T11:56:25.404Z",
+    "createdAt": "2026-11-29T11:56:25.404Z",
+    "scope": "clans",
+    "type": "player_left_clan",
+    "characterId": "24947",
+    "characterName": "gelikova",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=24947",
+    "clanId": "250",
+    "clanName": "Shadows of the Dusk"
+  },
+  {
+    "id": "38f530d7-ccc4-4fd1-a8df-132b36ed7d30",
+    "syncId": "2026-11-29T11:56:25.404Z",
+    "createdAt": "2026-11-29T11:56:25.404Z",
+    "scope": "clans",
+    "type": "player_reincarnation_level_up",
+    "characterId": "2094",
+    "characterName": "Мишаня",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=2094",
+    "clanId": "247",
+    "clanName": "Гладиаторы",
+    "oldLevel": 12,
+    "newLevel": 13
+  },
+  {
+    "id": "12ca1a5d-3964-4fd4-9515-a692f3acf39f",
+    "syncId": "2026-11-29T11:56:25.404Z",
+    "createdAt": "2026-11-29T11:56:25.404Z",
+    "scope": "clans",
+    "type": "player_left_clan",
+    "characterId": "3943",
+    "characterName": "тупик101",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=3943",
+    "clanId": "250",
+    "clanName": "Shadows of the Dusk"
+  },
+  {
     "id": "b112b59e-dc3f-4b8f-9f90-a678939f265e",
     "syncId": "2026-11-26T23:51:44.366Z",
     "createdAt": "2026-11-26T23:51:44.366Z",

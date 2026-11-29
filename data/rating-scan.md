@@ -815,9 +815,9 @@
 
 1. 911[13] — cuid=1244 — https://dm-game.com/index.php?file=infouser&cuid=1244
 2. Zorro[13] — cuid=4183 — https://dm-game.com/index.php?file=infouser&cuid=4183
-3. Tequila[12] — cuid=4116 — https://dm-game.com/index.php?file=infouser&cuid=4116
-4. Луч света[12] — cuid=1365 — https://dm-game.com/index.php?file=infouser&cuid=1365
-5. Мишаня[12] — cuid=2094 — https://dm-game.com/index.php?file=infouser&cuid=2094
+3. Мишаня[13] — cuid=2094 — https://dm-game.com/index.php?file=infouser&cuid=2094
+4. Tequila[12] — cuid=4116 — https://dm-game.com/index.php?file=infouser&cuid=4116
+5. Луч света[12] — cuid=1365 — https://dm-game.com/index.php?file=infouser&cuid=1365
 6. Крикс[11] — cuid=5605 — https://dm-game.com/index.php?file=infouser&cuid=5605
 7. Ангел из преисподней[9] — cuid=24289 — https://dm-game.com/index.php?file=infouser&cuid=24289
 8. Гарпий[9] — cuid=12846 — https://dm-game.com/index.php?file=infouser&cuid=12846
