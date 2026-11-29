@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-11-29T11:56:25.404Z",
+  "createdAt": "2026-11-29T22:17:03.706Z",
   "players": [
     {
       "cuid": "7939",
@@ -14235,9 +14235,9 @@
           "category": "research"
         },
         {
-          "id": "/layout/all/subject/achievement/2/begun.gif",
-          "name": "Мастер бегун",
-          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/begun.gif",
+          "id": "/layout/all/subject/achievement/2/lekar.gif",
+          "name": "Мастер лекарь",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/lekar.gif",
           "category": "profession"
         },
         {
@@ -14245,6 +14245,12 @@
           "name": "Букварь (2024)",
           "imageUrl": "https://dm-game.com/layout/all/subject/achievement/3/bukvar2024.gif",
           "category": "research"
+        },
+        {
+          "id": "/layout/all/subject/achievement/2/begun.gif",
+          "name": "Мастер бегун",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/begun.gif",
+          "category": "profession"
         }
       ]
     },
@@ -40507,8 +40513,10 @@
       "owner": "Tequila",
       "itemIds": [
         "401899",
+        "384573",
         "393584",
         "495721",
+        "522715",
         "594845",
         "491132",
         "384587",
@@ -40527,7 +40535,9 @@
       ],
       "itemNames": [
         "Амулет Текилы",
+        "Арбалет Текилы(Мд)(+12)",
         "Браслеты Текилы(Мд)",
+        "Верность",
         "Верность",
         "Верность",
         "Дубина Текилы(Мд)(+15)",
