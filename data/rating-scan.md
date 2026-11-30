@@ -51,66 +51,66 @@
 49. demon41k[8] — cuid=6672 — https://dm-game.com/index.php?file=infouser&cuid=6672
 50. DoogeCoin[8] — cuid=16383 — https://dm-game.com/index.php?file=infouser&cuid=16383
 51. Eddga[8] — cuid=5706 — https://dm-game.com/index.php?file=infouser&cuid=5706
-52. FaberGe[8] — cuid=18937 — https://dm-game.com/index.php?file=infouser&cuid=18937
-53. fisherman[8] — cuid=11119 — https://dm-game.com/index.php?file=infouser&cuid=11119
-54. francuz13[8] — cuid=12246 — https://dm-game.com/index.php?file=infouser&cuid=12246
-55. Gaminat0r[8] — cuid=9667 — https://dm-game.com/index.php?file=infouser&cuid=9667
-56. GaNNicuS[8] — cuid=4141 — https://dm-game.com/index.php?file=infouser&cuid=4141
-57. Goryc[8] — cuid=3717 — https://dm-game.com/index.php?file=infouser&cuid=3717
-58. GrayBas[8] — cuid=3964 — https://dm-game.com/index.php?file=infouser&cuid=3964
-59. Hid[8] — cuid=2147 — https://dm-game.com/index.php?file=infouser&cuid=2147
-60. Jackson[8] — cuid=3965 — https://dm-game.com/index.php?file=infouser&cuid=3965
-61. Jassminka[8] — cuid=9724 — https://dm-game.com/index.php?file=infouser&cuid=9724
-62. KAHuKYJlbl[8] — cuid=3960 — https://dm-game.com/index.php?file=infouser&cuid=3960
-63. KiPeX[8] — cuid=11226 — https://dm-game.com/index.php?file=infouser&cuid=11226
-64. LayraRicci[8] — cuid=1417 — https://dm-game.com/index.php?file=infouser&cuid=1417
-65. Leonidovich[8] — cuid=10518 — https://dm-game.com/index.php?file=infouser&cuid=10518
-66. LORA[8] — cuid=22178 — https://dm-game.com/index.php?file=infouser&cuid=22178
-67. MadDison[8] — cuid=6028 — https://dm-game.com/index.php?file=infouser&cuid=6028
-68. Melinda[8] — cuid=1073 — https://dm-game.com/index.php?file=infouser&cuid=1073
-69. MeXaHuK[8] — cuid=2307 — https://dm-game.com/index.php?file=infouser&cuid=2307
-70. Milady[8] — cuid=17756 — https://dm-game.com/index.php?file=infouser&cuid=17756
-71. Mina Stirit[8] — cuid=3811 — https://dm-game.com/index.php?file=infouser&cuid=3811
-72. NIGGGA[8] — cuid=2288 — https://dm-game.com/index.php?file=infouser&cuid=2288
-73. Nightmare[8] — cuid=4120 — https://dm-game.com/index.php?file=infouser&cuid=4120
-74. Nostromo[8] — cuid=1986 — https://dm-game.com/index.php?file=infouser&cuid=1986
-75. Onix[8] — cuid=6253 — https://dm-game.com/index.php?file=infouser&cuid=6253
-76. Player[8] — cuid=3607 — https://dm-game.com/index.php?file=infouser&cuid=3607
-77. Psycho[8] — cuid=4069 — https://dm-game.com/index.php?file=infouser&cuid=4069
-78. Ramiros Sanchos[8] — cuid=6705 — https://dm-game.com/index.php?file=infouser&cuid=6705
-79. Real Madrid[8] — cuid=11845 — https://dm-game.com/index.php?file=infouser&cuid=11845
-80. RealMaster[8] — cuid=1464 — https://dm-game.com/index.php?file=infouser&cuid=1464
-81. Ren[8] — cuid=24091 — https://dm-game.com/index.php?file=infouser&cuid=24091
-82. Revenge of queen Ann[8] — cuid=10655 — https://dm-game.com/index.php?file=infouser&cuid=10655
-83. Santa Muerte[8] — cuid=6299 — https://dm-game.com/index.php?file=infouser&cuid=6299
-84. Schneider11[8] — cuid=10106 — https://dm-game.com/index.php?file=infouser&cuid=10106
-85. Siyanie[8] — cuid=6138 — https://dm-game.com/index.php?file=infouser&cuid=6138
-86. Stilet[8] — cuid=3193 — https://dm-game.com/index.php?file=infouser&cuid=3193
-87. Undead of Pain[8] — cuid=4421 — https://dm-game.com/index.php?file=infouser&cuid=4421
-88. VirTuoZ[8] — cuid=9944 — https://dm-game.com/index.php?file=infouser&cuid=9944
-89. Whitewario[8] — cuid=6257 — https://dm-game.com/index.php?file=infouser&cuid=6257
-90. ZLOBUJAN[8] — cuid=2134 — https://dm-game.com/index.php?file=infouser&cuid=2134
-91. Андвари[8] — cuid=2187 — https://dm-game.com/index.php?file=infouser&cuid=2187
-92. Армагедон13[8] — cuid=1229 — https://dm-game.com/index.php?file=infouser&cuid=1229
-93. Бамблби[8] — cuid=4653 — https://dm-game.com/index.php?file=infouser&cuid=4653
-94. Веканс[8] — cuid=19475 — https://dm-game.com/index.php?file=infouser&cuid=19475
-95. вилда[8] — cuid=10021 — https://dm-game.com/index.php?file=infouser&cuid=10021
-96. Винни Пух[8] — cuid=7151 — https://dm-game.com/index.php?file=infouser&cuid=7151
-97. Воевода[8] — cuid=2014 — https://dm-game.com/index.php?file=infouser&cuid=2014
-98. Волчонок[8] — cuid=2338 — https://dm-game.com/index.php?file=infouser&cuid=2338
-99. ВОРОН[8] — cuid=3846 — https://dm-game.com/index.php?file=infouser&cuid=3846
-100. Герой[8] — cuid=2682 — https://dm-game.com/index.php?file=infouser&cuid=2682
-101. Гренка[8] — cuid=3647 — https://dm-game.com/index.php?file=infouser&cuid=3647
-102. ДИАЛЬ[8] — cuid=14046 — https://dm-game.com/index.php?file=infouser&cuid=14046
-103. Диявол[8] — cuid=2249 — https://dm-game.com/index.php?file=infouser&cuid=2249
-104. Дэмбель[8] — cuid=10013 — https://dm-game.com/index.php?file=infouser&cuid=10013
-105. Ежик в разрезе[8] — cuid=1979 — https://dm-game.com/index.php?file=infouser&cuid=1979
-106. Жрец[8] — cuid=1650 — https://dm-game.com/index.php?file=infouser&cuid=1650
-107. Зло[8] — cuid=1629 — https://dm-game.com/index.php?file=infouser&cuid=1629
-108. Зло_[8] — cuid=1170 — https://dm-game.com/index.php?file=infouser&cuid=1170
-109. Инквизитор[8] — cuid=1247 — https://dm-game.com/index.php?file=infouser&cuid=1247
-110. КАРАНТиН[8] — cuid=2283 — https://dm-game.com/index.php?file=infouser&cuid=2283
-111. Картоха[8] — cuid=2092 — https://dm-game.com/index.php?file=infouser&cuid=2092
+52. fisherman[8] — cuid=11119 — https://dm-game.com/index.php?file=infouser&cuid=11119
+53. francuz13[8] — cuid=12246 — https://dm-game.com/index.php?file=infouser&cuid=12246
+54. Gaminat0r[8] — cuid=9667 — https://dm-game.com/index.php?file=infouser&cuid=9667
+55. GaNNicuS[8] — cuid=4141 — https://dm-game.com/index.php?file=infouser&cuid=4141
+56. Goryc[8] — cuid=3717 — https://dm-game.com/index.php?file=infouser&cuid=3717
+57. GrayBas[8] — cuid=3964 — https://dm-game.com/index.php?file=infouser&cuid=3964
+58. Hid[8] — cuid=2147 — https://dm-game.com/index.php?file=infouser&cuid=2147
+59. Jackson[8] — cuid=3965 — https://dm-game.com/index.php?file=infouser&cuid=3965
+60. Jassminka[8] — cuid=9724 — https://dm-game.com/index.php?file=infouser&cuid=9724
+61. KAHuKYJlbl[8] — cuid=3960 — https://dm-game.com/index.php?file=infouser&cuid=3960
+62. KiPeX[8] — cuid=11226 — https://dm-game.com/index.php?file=infouser&cuid=11226
+63. LayraRicci[8] — cuid=1417 — https://dm-game.com/index.php?file=infouser&cuid=1417
+64. Leonidovich[8] — cuid=10518 — https://dm-game.com/index.php?file=infouser&cuid=10518
+65. LORA[8] — cuid=22178 — https://dm-game.com/index.php?file=infouser&cuid=22178
+66. MadDison[8] — cuid=6028 — https://dm-game.com/index.php?file=infouser&cuid=6028
+67. Melinda[8] — cuid=1073 — https://dm-game.com/index.php?file=infouser&cuid=1073
+68. MeXaHuK[8] — cuid=2307 — https://dm-game.com/index.php?file=infouser&cuid=2307
+69. Milady[8] — cuid=17756 — https://dm-game.com/index.php?file=infouser&cuid=17756
+70. Mina Stirit[8] — cuid=3811 — https://dm-game.com/index.php?file=infouser&cuid=3811
+71. NIGGGA[8] — cuid=2288 — https://dm-game.com/index.php?file=infouser&cuid=2288
+72. Nightmare[8] — cuid=4120 — https://dm-game.com/index.php?file=infouser&cuid=4120
+73. Nostromo[8] — cuid=1986 — https://dm-game.com/index.php?file=infouser&cuid=1986
+74. Onix[8] — cuid=6253 — https://dm-game.com/index.php?file=infouser&cuid=6253
+75. Player[8] — cuid=3607 — https://dm-game.com/index.php?file=infouser&cuid=3607
+76. Psycho[8] — cuid=4069 — https://dm-game.com/index.php?file=infouser&cuid=4069
+77. Ramiros Sanchos[8] — cuid=6705 — https://dm-game.com/index.php?file=infouser&cuid=6705
+78. Real Madrid[8] — cuid=11845 — https://dm-game.com/index.php?file=infouser&cuid=11845
+79. RealMaster[8] — cuid=1464 — https://dm-game.com/index.php?file=infouser&cuid=1464
+80. Ren[8] — cuid=24091 — https://dm-game.com/index.php?file=infouser&cuid=24091
+81. Revenge of queen Ann[8] — cuid=10655 — https://dm-game.com/index.php?file=infouser&cuid=10655
+82. Santa Muerte[8] — cuid=6299 — https://dm-game.com/index.php?file=infouser&cuid=6299
+83. Schneider11[8] — cuid=10106 — https://dm-game.com/index.php?file=infouser&cuid=10106
+84. Siyanie[8] — cuid=6138 — https://dm-game.com/index.php?file=infouser&cuid=6138
+85. Stilet[8] — cuid=3193 — https://dm-game.com/index.php?file=infouser&cuid=3193
+86. Undead of Pain[8] — cuid=4421 — https://dm-game.com/index.php?file=infouser&cuid=4421
+87. VirTuoZ[8] — cuid=9944 — https://dm-game.com/index.php?file=infouser&cuid=9944
+88. Whitewario[8] — cuid=6257 — https://dm-game.com/index.php?file=infouser&cuid=6257
+89. ZLOBUJAN[8] — cuid=2134 — https://dm-game.com/index.php?file=infouser&cuid=2134
+90. Андвари[8] — cuid=2187 — https://dm-game.com/index.php?file=infouser&cuid=2187
+91. Армагедон13[8] — cuid=1229 — https://dm-game.com/index.php?file=infouser&cuid=1229
+92. Бамблби[8] — cuid=4653 — https://dm-game.com/index.php?file=infouser&cuid=4653
+93. Веканс[8] — cuid=19475 — https://dm-game.com/index.php?file=infouser&cuid=19475
+94. вилда[8] — cuid=10021 — https://dm-game.com/index.php?file=infouser&cuid=10021
+95. Винни Пух[8] — cuid=7151 — https://dm-game.com/index.php?file=infouser&cuid=7151
+96. Воевода[8] — cuid=2014 — https://dm-game.com/index.php?file=infouser&cuid=2014
+97. Волчонок[8] — cuid=2338 — https://dm-game.com/index.php?file=infouser&cuid=2338
+98. ВОРОН[8] — cuid=3846 — https://dm-game.com/index.php?file=infouser&cuid=3846
+99. Герой[8] — cuid=2682 — https://dm-game.com/index.php?file=infouser&cuid=2682
+100. Гренка[8] — cuid=3647 — https://dm-game.com/index.php?file=infouser&cuid=3647
+101. ДИАЛЬ[8] — cuid=14046 — https://dm-game.com/index.php?file=infouser&cuid=14046
+102. Диявол[8] — cuid=2249 — https://dm-game.com/index.php?file=infouser&cuid=2249
+103. Дэмбель[8] — cuid=10013 — https://dm-game.com/index.php?file=infouser&cuid=10013
+104. Ежик в разрезе[8] — cuid=1979 — https://dm-game.com/index.php?file=infouser&cuid=1979
+105. Жрец[8] — cuid=1650 — https://dm-game.com/index.php?file=infouser&cuid=1650
+106. Зло[8] — cuid=1629 — https://dm-game.com/index.php?file=infouser&cuid=1629
+107. Зло_[8] — cuid=1170 — https://dm-game.com/index.php?file=infouser&cuid=1170
+108. Инквизитор[8] — cuid=1247 — https://dm-game.com/index.php?file=infouser&cuid=1247
+109. КАРАНТиН[8] — cuid=2283 — https://dm-game.com/index.php?file=infouser&cuid=2283
+110. Картоха[8] — cuid=2092 — https://dm-game.com/index.php?file=infouser&cuid=2092
+111. Клеопатра[8] — cuid=3189 — https://dm-game.com/index.php?file=infouser&cuid=3189
 112. Котенок[8] — cuid=4946 — https://dm-game.com/index.php?file=infouser&cuid=4946
 113. Красавица[8] — cuid=6756 — https://dm-game.com/index.php?file=infouser&cuid=6756
 114. Лагерта[8] — cuid=3036 — https://dm-game.com/index.php?file=infouser&cuid=3036
@@ -693,7 +693,7 @@
 5. Горлум[9] — cuid=6123 — https://dm-game.com/index.php?file=infouser&cuid=6123
 6. Careless[7] — cuid=3191 — https://dm-game.com/index.php?file=infouser&cuid=3191
 
-## Падшие и Ангелы — CLAN 232 — знайдено 40
+## Падшие и Ангелы — CLAN 232 — знайдено 41
 
 1. ХОМ[12] — cuid=2948 — https://dm-game.com/index.php?file=infouser&cuid=2948
 2. Hanibal[11] — cuid=8772 — https://dm-game.com/index.php?file=infouser&cuid=8772
@@ -719,22 +719,23 @@
 22. rasamaha[8] — cuid=21860 — https://dm-game.com/index.php?file=infouser&cuid=21860
 23. Tsarskiy[8] — cuid=8546 — https://dm-game.com/index.php?file=infouser&cuid=8546
 24. Tеletsss[8] — cuid=1370 — https://dm-game.com/index.php?file=infouser&cuid=1370
-25. Вампир[8] — cuid=3243 — https://dm-game.com/index.php?file=infouser&cuid=3243
-26. Древний Мир[8] — cuid=3448 — https://dm-game.com/index.php?file=infouser&cuid=3448
-27. ЗлобныйСуслик[8] — cuid=11230 — https://dm-game.com/index.php?file=infouser&cuid=11230
-28. Иваныч[8] — cuid=15084 — https://dm-game.com/index.php?file=infouser&cuid=15084
-29. Кись[8] — cuid=21993 — https://dm-game.com/index.php?file=infouser&cuid=21993
-30. Корвин[8] — cuid=4277 — https://dm-game.com/index.php?file=infouser&cuid=4277
-31. Мик31[8] — cuid=3182 — https://dm-game.com/index.php?file=infouser&cuid=3182
-32. Папай[8] — cuid=1981 — https://dm-game.com/index.php?file=infouser&cuid=1981
-33. Friiend[7] — cuid=28464 — https://dm-game.com/index.php?file=infouser&cuid=28464
-34. Добро[7] — cuid=15414 — https://dm-game.com/index.php?file=infouser&cuid=15414
-35. Роза[7] — cuid=27120 — https://dm-game.com/index.php?file=infouser&cuid=27120
-36. Чумик[7] — cuid=5934 — https://dm-game.com/index.php?file=infouser&cuid=5934
-37. Gillette[6] — cuid=2159 — https://dm-game.com/index.php?file=infouser&cuid=2159
-38. LastShade[6] — cuid=5904 — https://dm-game.com/index.php?file=infouser&cuid=5904
-39. Серега[5] — cuid=14688 — https://dm-game.com/index.php?file=infouser&cuid=14688
-40. Жорик с 90X[4] — cuid=24415 — https://dm-game.com/index.php?file=infouser&cuid=24415
+25. URBAN[8] — cuid=13883 — https://dm-game.com/index.php?file=infouser&cuid=13883
+26. Вампир[8] — cuid=3243 — https://dm-game.com/index.php?file=infouser&cuid=3243
+27. Древний Мир[8] — cuid=3448 — https://dm-game.com/index.php?file=infouser&cuid=3448
+28. ЗлобныйСуслик[8] — cuid=11230 — https://dm-game.com/index.php?file=infouser&cuid=11230
+29. Иваныч[8] — cuid=15084 — https://dm-game.com/index.php?file=infouser&cuid=15084
+30. Кись[8] — cuid=21993 — https://dm-game.com/index.php?file=infouser&cuid=21993
+31. Корвин[8] — cuid=4277 — https://dm-game.com/index.php?file=infouser&cuid=4277
+32. Мик31[8] — cuid=3182 — https://dm-game.com/index.php?file=infouser&cuid=3182
+33. Папай[8] — cuid=1981 — https://dm-game.com/index.php?file=infouser&cuid=1981
+34. Friiend[7] — cuid=28464 — https://dm-game.com/index.php?file=infouser&cuid=28464
+35. Добро[7] — cuid=15414 — https://dm-game.com/index.php?file=infouser&cuid=15414
+36. Роза[7] — cuid=27120 — https://dm-game.com/index.php?file=infouser&cuid=27120
+37. Чумик[7] — cuid=5934 — https://dm-game.com/index.php?file=infouser&cuid=5934
+38. Gillette[6] — cuid=2159 — https://dm-game.com/index.php?file=infouser&cuid=2159
+39. LastShade[6] — cuid=5904 — https://dm-game.com/index.php?file=infouser&cuid=5904
+40. Серега[5] — cuid=14688 — https://dm-game.com/index.php?file=infouser&cuid=14688
+41. Жорик с 90X[4] — cuid=24415 — https://dm-game.com/index.php?file=infouser&cuid=24415
 
 ## Храм Мечей — CLAN 235 — знайдено 15
 
@@ -754,7 +755,7 @@
 14. Shturmovik[7] — cuid=24036 — https://dm-game.com/index.php?file=infouser&cuid=24036
 15. Dark_Hunter[6] — cuid=8203 — https://dm-game.com/index.php?file=infouser&cuid=8203
 
-## Каратели — CLAN 237 — знайдено 10
+## Каратели — CLAN 237 — знайдено 9
 
 1. KITANA[11] — cuid=2878 — https://dm-game.com/index.php?file=infouser&cuid=2878
 2. Death[9] — cuid=15102 — https://dm-game.com/index.php?file=infouser&cuid=15102
@@ -762,10 +763,9 @@
 4. Mr_X[9] — cuid=2155 — https://dm-game.com/index.php?file=infouser&cuid=2155
 5. Tutti_Frutti[9] — cuid=1846 — https://dm-game.com/index.php?file=infouser&cuid=1846
 6. Mary Kate[8] — cuid=11898 — https://dm-game.com/index.php?file=infouser&cuid=11898
-7. Клеопатра[8] — cuid=3189 — https://dm-game.com/index.php?file=infouser&cuid=3189
-8. тедо 1[8] — cuid=2317 — https://dm-game.com/index.php?file=infouser&cuid=2317
-9. Majesty[7] — cuid=18354 — https://dm-game.com/index.php?file=infouser&cuid=18354
-10. Sambuka[5] — cuid=17624 — https://dm-game.com/index.php?file=infouser&cuid=17624
+7. тедо 1[8] — cuid=2317 — https://dm-game.com/index.php?file=infouser&cuid=2317
+8. Majesty[7] — cuid=18354 — https://dm-game.com/index.php?file=infouser&cuid=18354
+9. Sambuka[5] — cuid=17624 — https://dm-game.com/index.php?file=infouser&cuid=17624
 
 ## Київська Русь (на роспуск) — CLAN 241 — знайдено 1
 
