@@ -1,9 +1,22 @@
 {
-  "updatedAt": "2026-11-30T13:31:48.699Z",
+  "updatedAt": "2026-12-01T05:49:47.113Z",
   "sourceUrl": "https://dm-game.com/guide/news.php?rid=48&index=1",
   "archiveComplete": true,
   "archivePages": 19,
   "items": [
+    {
+      "id": "dm-news-5823",
+      "tid": "5823",
+      "title": "«Фестиваль Бойцов» завершён",
+      "publishedAt": "2026-11-30",
+      "createdAt": "2026-11-30T12:00:00.000Z",
+      "body": "«Фестиваль Бойцов» завершён, призы разосланы участникам.",
+      "sourceUrl": "https://dm-game.com/guide/news.php?tid=5823",
+      "commentCount": 0,
+      "category": "festival",
+      "festivalType": "fighters",
+      "comments": []
+    },
     {
       "id": "dm-news-5820",
       "tid": "5820",
@@ -12,10 +25,18 @@
       "createdAt": "2026-11-24T12:00:00.000Z",
       "body": "«Фестиваль Бойцов» открыт и продлится до 30.11.2026 19:00. Подробности и участие — на странице фестиваля в таверне.",
       "sourceUrl": "https://dm-game.com/guide/news.php?tid=5820",
-      "commentCount": 0,
+      "commentCount": 1,
       "category": "festival",
       "festivalType": "fighters",
-      "comments": []
+      "comments": [
+        {
+          "author": "",
+          "date": "2026-11-30 19:55:51",
+          "body": "19:00 [Система]: Nik , Альф , MoNiKa , DooMavoD , Medved76 , Гарпий , Bukashka , немец , Skullreaper , Чудик , skytango , Zhulik , Mixser , Сладкий Грех , Marishka , GUCCI , DanGar , Горлум ,\nегиптянин , Vazilin , russ7707 , black metals , Ангел из преисподней , rasamaha , Bloodthirsty warrior , Kitty , Friiend , melnikov , Гаденыш , FaberGe , тупик101 , Роза , Enjoyfen , Философ ,\nfisherman , ко4евник , ARTICK , Бабай ТОП 50 самых отважных воинов.Получают Орден отваги сроком на 1 месяц и + 20% к опыту во всех боях\n19:00 [Система]: Антип , Я человек , SubZero , Безликий , FaLLeN , sinful , Dillinger , oFFWhite , Takezo , Ведьмак , Tequila , CJIECAPb , Black_knight , serg13 , Gudini , Zorro , ФКСПАРТАK , Hanibal ,\nInDigo , 911 , Euphoria , Тьма , bolt1k , Крикс , MAX PAYNE ТОП 25 самых отважных воинов.Получают Орден отваги сроком на 1 месяц и + 15% к опыту во всех боях\n19:00 [Система]: Мишаня , Лень , Артур , Катерина , Таракашка ТОП 10 самых отважных воинов.Получают Орден отваги сроком на 1 месяц и + 10% к опыту\nво всех боях ::pac_man",
+          "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=2122",
+          "isSystemResult": true
+        }
+      ]
     },
     {
       "id": "dm-news-5817",
