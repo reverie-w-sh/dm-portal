@@ -1,5 +1,73 @@
 [
   {
+    "id": "e6bcfabe-fca4-4d1f-8b63-7e99e6593b12",
+    "syncId": "2026-12-02T13:12:39.082Z",
+    "createdAt": "2026-12-02T13:12:39.082Z",
+    "scope": "clans",
+    "type": "player_position_changed",
+    "characterId": "22733",
+    "characterName": "Bukashka",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=22733",
+    "clanId": "235",
+    "clanName": "Храм Мечей",
+    "oldPosition": "Букашечка",
+    "newPosition": "Глава сообщества"
+  },
+  {
+    "id": "017828fe-eeb5-49ab-8745-dd94971eaff4",
+    "syncId": "2026-12-02T13:12:39.082Z",
+    "createdAt": "2026-12-02T13:12:39.082Z",
+    "scope": "clans",
+    "type": "player_position_changed",
+    "characterId": "31541",
+    "characterName": "war10k",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=31541",
+    "clanId": "206",
+    "clanName": "Бомжи Кровожадного Мира",
+    "oldPosition": "Член сообщества",
+    "newPosition": ""
+  },
+  {
+    "id": "6a4c812a-a68a-456c-8fe3-794dbd3c23cc",
+    "syncId": "2026-12-02T13:12:39.082Z",
+    "createdAt": "2026-12-02T13:12:39.082Z",
+    "scope": "personal-smiles",
+    "type": "personal_smile_added",
+    "characterId": "22733",
+    "characterName": "Bukashka",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=22733",
+    "amount": 5,
+    "oldCount": 14,
+    "newCount": 19,
+    "addedSmiles": [
+      "https://dm-game.com/layout/all/smiles/prv_bukashka16.gif",
+      "https://dm-game.com/layout/all/smiles/prv_bukashka17.gif",
+      "https://dm-game.com/layout/all/smiles/prv_bukashka18.gif",
+      "https://dm-game.com/layout/all/smiles/prv_bukashka19.gif",
+      "https://dm-game.com/layout/all/smiles/prv_bukashka20.gif"
+    ]
+  },
+  {
+    "id": "c254f0e8-2ed7-4900-9790-5f57d06ca769",
+    "syncId": "2026-12-02T13:12:39.082Z",
+    "createdAt": "2026-12-02T13:12:39.082Z",
+    "scope": "personal-smiles",
+    "type": "personal_smile_added",
+    "characterId": "5285",
+    "characterName": "Стьюи",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=5285",
+    "amount": 5,
+    "oldCount": 7,
+    "newCount": 12,
+    "addedSmiles": [
+      "https://dm-game.com/layout/all/smiles/prv_stui8.gif",
+      "https://dm-game.com/layout/all/smiles/prv_stui9.gif",
+      "https://dm-game.com/layout/all/smiles/prv_stui10.gif",
+      "https://dm-game.com/layout/all/smiles/prv_stui11.gif",
+      "https://dm-game.com/layout/all/smiles/prv_stui12.gif"
+    ]
+  },
+  {
     "id": "46c28c55-dd84-49ab-96c9-9d5efef9399a",
     "syncId": "2026-11-30T13:31:49.187Z",
     "createdAt": "2026-11-30T13:31:49.187Z",

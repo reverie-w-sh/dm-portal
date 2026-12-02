@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T05:49:47.736Z",
+  "createdAt": "2026-12-02T13:12:39.082Z",
   "players": [
     {
       "cuid": "7939",
@@ -9344,7 +9344,7 @@
       "reincarnationLevel": 9,
       "clanId": "235",
       "clanName": "Храм Мечей",
-      "position": "Букашечка",
+      "position": "Глава сообщества",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=22733",
       "marriageKnown": true,
       "marriagePartner": "Стьюи",
@@ -36715,7 +36715,7 @@
       "reincarnationLevel": null,
       "clanId": "206",
       "clanName": "Бомжи Кровожадного Мира",
-      "position": "Член сообщества",
+      "position": "",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=31541",
       "marriageKnown": true,
       "marriagePartner": "",
@@ -37750,7 +37750,6 @@
         "334529",
         "514075",
         "383645",
-        "331743",
         "401117",
         "365295",
         "415008",
@@ -37794,7 +37793,6 @@
         "Лук из Травы(Мд)",
         "Меч из Травы(Мд)(+12)",
         "Меч из Травы(Мд)(+15)",
-        "Наручи из Травы(Мд)",
         "Перчатка Боксёра(Мд)(+12)",
         "Перчатка Боксёра(Мд)(+15)",
         "Перчатки Боксёра(Мд)",
@@ -41339,6 +41337,33 @@
       ]
     },
     {
+      "cuid": "22733",
+      "nick": "Bukashka",
+      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=22733",
+      "personalSmilesCount": 19,
+      "personalSmiles": [
+        "https://dm-game.com/layout/all/smiles/prv_bukashka1.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka2.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka3.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka4.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka5.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka6.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka7.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka8.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka9.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka11.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka12.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka13.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka14.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka15.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka16.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka17.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka18.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka19.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka20.gif"
+      ]
+    },
+    {
       "cuid": "7939",
       "nick": "Артур",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=7939",
@@ -41435,28 +41460,6 @@
       ]
     },
     {
-      "cuid": "22733",
-      "nick": "Bukashka",
-      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=22733",
-      "personalSmilesCount": 14,
-      "personalSmiles": [
-        "https://dm-game.com/layout/all/smiles/prv_bukashka1.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka2.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka3.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka4.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka5.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka6.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka7.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka8.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka9.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka11.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka12.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka13.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka14.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka15.gif"
-      ]
-    },
-    {
       "cuid": "1958",
       "nick": "Noelvena",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=1958",
@@ -41496,6 +41499,26 @@
         "https://dm-game.com/layout/all/smiles/prv_ezf5.gif",
         "https://dm-game.com/layout/all/smiles/gav_gav.gif",
         "https://dm-game.com/layout/all/smiles/prv_daj.gif"
+      ]
+    },
+    {
+      "cuid": "5285",
+      "nick": "Стьюи",
+      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=5285",
+      "personalSmilesCount": 12,
+      "personalSmiles": [
+        "https://dm-game.com/layout/all/smiles/prv_stju.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stju2.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stju3.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stju4.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stju5.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stju6.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stui7.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stui8.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stui9.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stui10.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stui11.gif",
+        "https://dm-game.com/layout/all/smiles/prv_stui12.gif"
       ]
     },
     {
@@ -41701,21 +41724,6 @@
         "https://dm-game.com/layout/all/smiles/prv_len3.gif",
         "https://dm-game.com/layout/all/smiles/prv_len4.gif",
         "https://dm-game.com/layout/all/smiles/prv_len5.gif"
-      ]
-    },
-    {
-      "cuid": "5285",
-      "nick": "Стьюи",
-      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=5285",
-      "personalSmilesCount": 7,
-      "personalSmiles": [
-        "https://dm-game.com/layout/all/smiles/prv_stju.gif",
-        "https://dm-game.com/layout/all/smiles/prv_stju2.gif",
-        "https://dm-game.com/layout/all/smiles/prv_stju3.gif",
-        "https://dm-game.com/layout/all/smiles/prv_stju4.gif",
-        "https://dm-game.com/layout/all/smiles/prv_stju5.gif",
-        "https://dm-game.com/layout/all/smiles/prv_stju6.gif",
-        "https://dm-game.com/layout/all/smiles/prv_stui7.gif"
       ]
     },
     {
