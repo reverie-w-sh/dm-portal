@@ -5,6 +5,7 @@ import sharp from "sharp";
 import playersJson from "../../../../data/players.json";
 import ratingsJson from "../../../../data/ratings.json";
 import { getExperienceProgress } from "@/lib/experience";
+import { SITE_URL } from "@/lib/metadata";
 
 type Player = {
   cuid: string;
@@ -43,9 +44,24 @@ async function pngDataUri(bytes: Buffer): Promise<string> {
   return `data:image/png;base64,${png.toString("base64")}`;
 }
 
+async function readPublicFile(path: string): Promise<Buffer> {
+  const relative = path.replace(/^\/+/, "");
+  try {
+    return await readFile(join(process.cwd(), "public", relative));
+  } catch {
+    // Большие файлы (портреты персонажей) не упакованы в серверную функцию,
+    // поэтому берём их с самого сайта, где они лежат как статические файлы.
+    const base = process.env.URL || process.env.DEPLOY_PRIME_URL || SITE_URL;
+    const response = await fetch(new URL(`/${encodeURI(relative)}`, base));
+    if (!response.ok) {
+      throw new Error(`Не удалось загрузить ${relative}: ${response.status}`);
+    }
+    return Buffer.from(await response.arrayBuffer());
+  }
+}
+
 async function localImage(path: string): Promise<string> {
-  const bytes = await readFile(join(process.cwd(), "public", path.replace(/^\/+/, "")));
-  return pngDataUri(bytes);
+  return pngDataUri(await readPublicFile(path));
 }
 
 async function imageSource(path?: string): Promise<string> {
