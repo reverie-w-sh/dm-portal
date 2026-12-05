@@ -1,4 +1,4 @@
-## Без клана — CLANLESS — знайдено 555
+## Без клана — CLANLESS — знайдено 556
 
 1. bossmaze16[16] — cuid=10711 — https://dm-game.com/index.php?file=infouser&cuid=10711
 2. bossmaze15[15] — cuid=10709 — https://dm-game.com/index.php?file=infouser&cuid=10709
@@ -551,10 +551,11 @@
 549. Титановая Лоза[4] — cuid=2725 — https://dm-game.com/index.php?file=infouser&cuid=2725
 550. Укрон[4] — cuid=8767 — https://dm-game.com/index.php?file=infouser&cuid=8767
 551. хлебушек19[4] — cuid=13054 — https://dm-game.com/index.php?file=infouser&cuid=13054
-552. ЦАРЮКА[4] — cuid=4668 — https://dm-game.com/index.php?file=infouser&cuid=4668
-553. Чиназес[4] — cuid=32298 — https://dm-game.com/index.php?file=infouser&cuid=32298
-554. Чингиз[4] — cuid=32094 — https://dm-game.com/index.php?file=infouser&cuid=32094
-555. Эрагон[4] — cuid=7800 — https://dm-game.com/index.php?file=infouser&cuid=7800
+552. Царь[4] — cuid=32419 — https://dm-game.com/index.php?file=infouser&cuid=32419
+553. ЦАРЮКА[4] — cuid=4668 — https://dm-game.com/index.php?file=infouser&cuid=4668
+554. Чиназес[4] — cuid=32298 — https://dm-game.com/index.php?file=infouser&cuid=32298
+555. Чингиз[4] — cuid=32094 — https://dm-game.com/index.php?file=infouser&cuid=32094
+556. Эрагон[4] — cuid=7800 — https://dm-game.com/index.php?file=infouser&cuid=7800
 
 ## Хранители — CLAN 7 — знайдено 2
 
