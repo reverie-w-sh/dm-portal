@@ -1,5 +1,19 @@
 [
   {
+    "id": "2ed5b43f-1abe-4ca2-9981-6bb97229c2da",
+    "syncId": "2026-12-06T11:51:20.466Z",
+    "createdAt": "2026-12-06T11:51:20.466Z",
+    "scope": "clans",
+    "type": "player_position_changed",
+    "characterId": "22695",
+    "characterName": "MadDad",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=22695",
+    "clanId": "243",
+    "clanName": "Guardians",
+    "oldPosition": "Холодный",
+    "newPosition": "Молчун"
+  },
+  {
     "id": "0753dd85-823a-4909-99c0-4bce9af71cac",
     "syncId": "2026-12-04T13:56:06.768Z",
     "createdAt": "2026-12-04T13:56:06.768Z",
