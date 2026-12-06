@@ -1,5 +1,45 @@
 [
   {
+    "id": "1e49b214-b923-4eb8-b31f-0ed35673e8fd",
+    "syncId": "2026-12-06T22:31:22.476Z",
+    "createdAt": "2026-12-06T22:31:22.476Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "2122",
+    "characterName": "oFFWhite",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=2122",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/4/shadow2.gif",
+        "name": "Мастер леса теней",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/4/shadow2.gif",
+        "category": "underground"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
+    "id": "b37f006b-7cb1-4d90-8659-e590c7033906",
+    "syncId": "2026-12-06T22:31:22.476Z",
+    "createdAt": "2026-12-06T22:31:22.476Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "8772",
+    "characterName": "Hanibal",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=8772",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/4/shadow2.gif",
+        "name": "Мастер леса теней",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/4/shadow2.gif",
+        "category": "underground"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
     "id": "2ed5b43f-1abe-4ca2-9981-6bb97229c2da",
     "syncId": "2026-12-06T11:51:20.466Z",
     "createdAt": "2026-12-06T11:51:20.466Z",

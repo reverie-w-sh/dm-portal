@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:50:59.761Z",
+  "updatedAt": "2026-12-06T22:30:58.646Z",
   "ratings": {
     "fishing": {
       "title": "Лучшие рыболовы",
@@ -9,19 +9,19 @@
           "rank": 1,
           "name": "Takezo",
           "level": 12,
-          "value": 45859
+          "value": 45871
         },
         {
           "rank": 2,
           "name": "Zorro",
           "level": 15,
-          "value": 43228
+          "value": 43261
         },
         {
           "rank": 3,
           "name": "Tequila",
-          "level": 12,
-          "value": 42672
+          "level": 15,
+          "value": 42696
         },
         {
           "rank": 4,
@@ -33,7 +33,7 @@
           "rank": 5,
           "name": "911",
           "level": 15,
-          "value": 38765
+          "value": 38789
         },
         {
           "rank": 6,
@@ -45,19 +45,19 @@
           "rank": 7,
           "name": "InDigo",
           "level": 15,
-          "value": 30351
+          "value": 30352
         },
         {
           "rank": 8,
           "name": "Black_knight",
           "level": 8,
-          "value": 27134
+          "value": 27135
         },
         {
           "rank": 9,
           "name": "Александр Николаевич",
           "level": 15,
-          "value": 28275
+          "value": 28284
         },
         {
           "rank": 10,
@@ -69,13 +69,13 @@
           "rank": 11,
           "name": "Луч света",
           "level": 15,
-          "value": 26743
+          "value": 26747
         },
         {
           "rank": 12,
           "name": "Горлум",
           "level": 10,
-          "value": 25155
+          "value": 25174
         },
         {
           "rank": 13,
@@ -87,37 +87,37 @@
           "rank": 14,
           "name": "ЭХО",
           "level": 14,
-          "value": 25399
+          "value": 25403
         },
         {
           "rank": 15,
           "name": "Мужские слезы",
           "level": 15,
-          "value": 24879
+          "value": 24883
         },
         {
           "rank": 16,
           "name": "sinful",
           "level": 11,
-          "value": 22704
+          "value": 22720
         },
         {
           "rank": 17,
           "name": "FaLLeN",
-          "level": 13,
-          "value": 19495
+          "level": 11,
+          "value": 19507
         },
         {
           "rank": 18,
           "name": "Fistashka",
           "level": 14,
-          "value": 19203
+          "value": 19219
         },
         {
           "rank": 19,
           "name": "Hanibal",
           "level": 13,
-          "value": 19185
+          "value": 19190
         },
         {
           "rank": 20,
@@ -135,31 +135,31 @@
           "rank": 1,
           "name": "Мишаня",
           "level": 16,
-          "value": 89043
+          "value": 89066
         },
         {
           "rank": 2,
           "name": "Катерина",
           "level": 16,
-          "value": 87622
+          "value": 87647
         },
         {
           "rank": 3,
           "name": "Takezo",
           "level": 12,
-          "value": 79022
+          "value": 79037
         },
         {
           "rank": 4,
           "name": "InDigo",
           "level": 15,
-          "value": 78655
+          "value": 78665
         },
         {
           "rank": 5,
           "name": "Александр Николаевич",
           "level": 15,
-          "value": 74385
+          "value": 74393
         },
         {
           "rank": 6,
@@ -171,37 +171,37 @@
           "rank": 7,
           "name": "Zorro",
           "level": 15,
-          "value": 59677
+          "value": 59694
         },
         {
           "rank": 8,
           "name": "Артур",
           "level": 16,
-          "value": 59160
+          "value": 59179
         },
         {
           "rank": 9,
           "name": "Таракашка",
-          "level": 11,
-          "value": 56807
+          "level": 17,
+          "value": 56814
         },
         {
           "rank": 10,
           "name": "911",
           "level": 15,
-          "value": 53489
+          "value": 53502
         },
         {
           "rank": 11,
           "name": "Партизан",
           "level": 14,
-          "value": 51180
+          "value": 51192
         },
         {
           "rank": 12,
           "name": "Луч света",
           "level": 15,
-          "value": 49587
+          "value": 49600
         },
         {
           "rank": 13,
@@ -219,19 +219,19 @@
           "rank": 15,
           "name": "Горлум",
           "level": 10,
-          "value": 49086
+          "value": 49091
         },
         {
           "rank": 16,
           "name": "Hanibal",
           "level": 13,
-          "value": 48860
+          "value": 48873
         },
         {
           "rank": 17,
           "name": "Tequila",
-          "level": 12,
-          "value": 48441
+          "level": 15,
+          "value": 48454
         },
         {
           "rank": 18,
@@ -249,7 +249,7 @@
           "rank": 20,
           "name": "Fistashka",
           "level": 14,
-          "value": 47248
+          "value": 47260
         }
       ]
     },
@@ -387,13 +387,13 @@
           "rank": 1,
           "name": "sinful",
           "level": 11,
-          "value": 358688
+          "value": 366773
         },
         {
           "rank": 2,
           "name": "Tequila",
-          "level": 12,
-          "value": 358317
+          "level": 15,
+          "value": 358984
         },
         {
           "rank": 3,
@@ -404,7 +404,7 @@
         {
           "rank": 4,
           "name": "Gudini",
-          "level": 12,
+          "level": 10,
           "value": 238258
         },
         {
@@ -422,8 +422,8 @@
         {
           "rank": 7,
           "name": "FaLLeN",
-          "level": 13,
-          "value": 114165
+          "level": 11,
+          "value": 114306
         },
         {
           "rank": 8,
@@ -434,7 +434,7 @@
         {
           "rank": 9,
           "name": "Таракашка",
-          "level": 11,
+          "level": 17,
           "value": 107828
         },
         {
@@ -453,7 +453,7 @@
           "rank": 12,
           "name": "Takezo",
           "level": 12,
-          "value": 69804
+          "value": 69833
         },
         {
           "rank": 13,
@@ -501,7 +501,7 @@
           "rank": 20,
           "name": "Мужские слезы",
           "level": 15,
-          "value": 45634
+          "value": 45635
         }
       ]
     },
@@ -554,7 +554,7 @@
         {
           "rank": 8,
           "name": "Таракашка",
-          "level": 11,
+          "level": 17,
           "value": 600
         },
         {
@@ -650,7 +650,7 @@
         {
           "rank": 3,
           "name": "Таракашка",
-          "level": 11,
+          "level": 17,
           "value": 2000
         },
         {
@@ -685,15 +685,15 @@
         },
         {
           "rank": 9,
-          "name": "MAX PAYNE",
+          "name": "Tequila",
           "level": 15,
-          "value": 1514
+          "value": 1516
         },
         {
           "rank": 10,
-          "name": "Tequila",
-          "level": 12,
-          "value": 1512
+          "name": "MAX PAYNE",
+          "level": 15,
+          "value": 1514
         },
         {
           "rank": 11,
@@ -710,7 +710,7 @@
         {
           "rank": 13,
           "name": "FaLLeN",
-          "level": 13,
+          "level": 11,
           "value": 1502
         },
         {
@@ -722,7 +722,7 @@
         {
           "rank": 15,
           "name": "Gudini",
-          "level": 12,
+          "level": 10,
           "value": 1501
         },
         {
@@ -771,12 +771,12 @@
           "rank": 1,
           "name": "InDigo",
           "level": 15,
-          "value": 36342
+          "value": 36415
         },
         {
           "rank": 2,
           "name": "Таракашка",
-          "level": 11,
+          "level": 17,
           "value": 10966
         },
         {
@@ -818,7 +818,7 @@
         {
           "rank": 9,
           "name": "FaLLeN",
-          "level": 13,
+          "level": 11,
           "value": 8006
         },
         {
@@ -890,7 +890,7 @@
         {
           "rank": 1,
           "name": "Таракашка",
-          "level": 11,
+          "level": 17,
           "value": 3002
         },
         {
@@ -932,7 +932,7 @@
         {
           "rank": 7,
           "name": "FaLLeN",
-          "level": 13,
+          "level": 11,
           "value": 1177
         },
         {
@@ -1058,7 +1058,7 @@
         {
           "rank": 7,
           "name": "Таракашка",
-          "level": 11,
+          "level": 17,
           "value": 20000
         },
         {
@@ -1076,7 +1076,7 @@
         {
           "rank": 10,
           "name": "Tequila",
-          "level": 12,
+          "level": 15,
           "value": 17547
         },
         {
@@ -1100,7 +1100,7 @@
         {
           "rank": 14,
           "name": "Ведьмак",
-          "level": 10,
+          "level": 15,
           "value": 15500
         },
         {
@@ -1142,7 +1142,7 @@
         {
           "rank": 1,
           "name": "Таракашка",
-          "level": 11,
+          "level": 17,
           "value": 2912
         },
         {
@@ -1160,7 +1160,7 @@
         {
           "rank": 4,
           "name": "Tequila",
-          "level": 12,
+          "level": 15,
           "value": 1069
         },
         {
@@ -1184,7 +1184,7 @@
         {
           "rank": 8,
           "name": "Бабай",
-          "level": 11,
+          "level": 10,
           "value": 680
         },
         {
@@ -1256,7 +1256,7 @@
         {
           "rank": 20,
           "name": "Ведьмак",
-          "level": 10,
+          "level": 15,
           "value": 185
         }
       ]
@@ -1273,12 +1273,12 @@
         {
           "rank": 2,
           "name": "Ozune",
-          "value": "22800"
+          "value": "22801"
         },
         {
           "rank": 3,
           "name": "die Wölfchen",
-          "value": "21689"
+          "value": "21691"
         },
         {
           "rank": 4,
@@ -1288,7 +1288,7 @@
         {
           "rank": 5,
           "name": "Падшие и Ангелы",
-          "value": "16392"
+          "value": "16396"
         },
         {
           "rank": 6,
@@ -1298,7 +1298,7 @@
         {
           "rank": 7,
           "name": "Гладиаторы",
-          "value": "12495"
+          "value": "12499"
         },
         {
           "rank": 8,
@@ -1412,25 +1412,25 @@
           "rank": 1,
           "name": "InDigo",
           "level": 15,
-          "value": 270492
+          "value": 270574
         },
         {
           "rank": 2,
           "name": "Hanibal",
           "level": 13,
-          "value": 165433
+          "value": 165593
         },
         {
           "rank": 3,
           "name": "911",
           "level": 15,
-          "value": 157854
+          "value": 158041
         },
         {
           "rank": 4,
           "name": "Takezo",
           "level": 12,
-          "value": 151981
+          "value": 152061
         },
         {
           "rank": 5,
@@ -1448,13 +1448,13 @@
           "rank": 7,
           "name": "Мужские слезы",
           "level": 15,
-          "value": 122783
+          "value": 122920
         },
         {
           "rank": 8,
           "name": "Александр Николаевич",
           "level": 15,
-          "value": 116851
+          "value": 117055
         },
         {
           "rank": 9,
@@ -1471,26 +1471,26 @@
         {
           "rank": 11,
           "name": "Tequila",
-          "level": 12,
-          "value": 100962
+          "level": 15,
+          "value": 101126
         },
         {
           "rank": 12,
           "name": "Горлум",
           "level": 10,
-          "value": 93993
+          "value": 94039
         },
         {
           "rank": 13,
           "name": "Zorro",
           "level": 15,
-          "value": 84986
+          "value": 85079
         },
         {
           "rank": 14,
           "name": "sinful",
           "level": 11,
-          "value": 81800
+          "value": 81955
         },
         {
           "rank": 15,
@@ -1502,7 +1502,7 @@
           "rank": 16,
           "name": "Катерина",
           "level": 16,
-          "value": 79057
+          "value": 79220
         },
         {
           "rank": 17,
@@ -1514,7 +1514,7 @@
           "rank": 18,
           "name": "белый вепрь",
           "level": 11,
-          "value": 71322
+          "value": 71350
         },
         {
           "rank": 19,
@@ -1526,7 +1526,7 @@
           "rank": 20,
           "name": "Мишаня",
           "level": 16,
-          "value": 65313
+          "value": 65425
         }
       ]
     },
@@ -1542,12 +1542,12 @@
         {
           "rank": 2,
           "name": "Ozune",
-          "value": "22800"
+          "value": "22801"
         },
         {
           "rank": 3,
           "name": "die Wölfchen",
-          "value": "21689"
+          "value": "21691"
         },
         {
           "rank": 4,
@@ -1557,7 +1557,7 @@
         {
           "rank": 5,
           "name": "Падшие и Ангелы",
-          "value": "16392"
+          "value": "16396"
         },
         {
           "rank": 6,
@@ -1567,7 +1567,7 @@
         {
           "rank": 7,
           "name": "Гладиаторы",
-          "value": "12495"
+          "value": "12499"
         },
         {
           "rank": 8,
@@ -1854,24 +1854,33 @@
       "items": [
         {
           "rank": 1,
-          "name": "Катерина",
-          "level": 16,
-          "value": 2890722090,
-          "experience": 2890722090,
-          "monsterWins": 279090,
-          "playerWins": 741
+          "name": "Таракашка",
+          "level": 17,
+          "value": 3162458965,
+          "experience": 3162458965,
+          "monsterWins": 133960,
+          "playerWins": 1299
         },
         {
           "rank": 2,
+          "name": "Катерина",
+          "level": 16,
+          "value": 2890796207,
+          "experience": 2890796207,
+          "monsterWins": 279100,
+          "playerWins": 741
+        },
+        {
+          "rank": 3,
           "name": "Артур",
           "level": 16,
-          "value": 2685323367,
-          "experience": 2685323367,
+          "value": 2686017064,
+          "experience": 2686017064,
           "monsterWins": 353257,
           "playerWins": 1995
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "Дэмбель",
           "level": 16,
           "value": 2624584315,
@@ -1880,7 +1889,7 @@
           "playerWins": 44
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "bossmaze16",
           "level": 16,
           "value": 2623360000,
@@ -1889,7 +1898,7 @@
           "playerWins": 0
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Sharik",
           "level": 16,
           "value": 1614137349,
@@ -1898,16 +1907,16 @@
           "playerWins": 2038
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Мишаня",
           "level": 16,
-          "value": 1579100889,
-          "experience": 1579100889,
+          "value": 1579183670,
+          "experience": 1579183670,
           "monsterWins": 265984,
           "playerWins": 2178
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Rüdiger",
           "level": 16,
           "value": 1476878061,
@@ -1916,7 +1925,7 @@
           "playerWins": 274
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Bombita",
           "level": 16,
           "value": 1471817200,
@@ -1925,16 +1934,16 @@
           "playerWins": 180
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Zorro",
           "level": 15,
-          "value": 1400114622,
-          "experience": 1400114622,
-          "monsterWins": 361390,
+          "value": 1400833684,
+          "experience": 1400833684,
+          "monsterWins": 361540,
           "playerWins": 2489
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "WanTeck",
           "level": 15,
           "value": 1398601982,
@@ -1943,7 +1952,7 @@
           "playerWins": 1574
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "mob_15k",
           "level": 15,
           "value": 1311360000,
@@ -1952,7 +1961,7 @@
           "playerWins": 0
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "bossmaze15",
           "level": 15,
           "value": 1311360000,
@@ -1961,7 +1970,7 @@
           "playerWins": 0
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Пылающий феникс",
           "level": 14,
           "value": 1247360000,
@@ -1970,34 +1979,43 @@
           "playerWins": 0
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Луч света",
           "level": 15,
-          "value": 1222289263,
-          "experience": 1222289263,
+          "value": 1222306913,
+          "experience": 1222306913,
           "monsterWins": 214378,
           "playerWins": 691
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "KiraYan",
           "level": 15,
-          "value": 1153385394,
-          "experience": 1153385394,
-          "monsterWins": 158487,
+          "value": 1153581165,
+          "experience": 1153581165,
+          "monsterWins": 158541,
           "playerWins": 1483
         },
         {
-          "rank": 16,
+          "rank": 17,
+          "name": "Tequila",
+          "level": 15,
+          "value": 1151715561,
+          "experience": 1151715561,
+          "monsterWins": 300881,
+          "playerWins": 2424
+        },
+        {
+          "rank": 18,
           "name": "Александр Николаевич",
           "level": 15,
-          "value": 1140641687,
-          "experience": 1140641687,
-          "monsterWins": 486410,
+          "value": 1140916183,
+          "experience": 1140916183,
+          "monsterWins": 486603,
           "playerWins": 152
         },
         {
-          "rank": 17,
+          "rank": 19,
           "name": "Piranha",
           "level": 15,
           "value": 1049907320,
@@ -2006,25 +2024,25 @@
           "playerWins": 307
         },
         {
-          "rank": 18,
+          "rank": 20,
           "name": "Мужские слезы",
           "level": 15,
-          "value": 1000869994,
-          "experience": 1000869994,
-          "monsterWins": 256329,
+          "value": 1000870178,
+          "experience": 1000870178,
+          "monsterWins": 256513,
           "playerWins": 877
         },
         {
-          "rank": 19,
+          "rank": 21,
           "name": "911",
           "level": 15,
-          "value": 974573936,
-          "experience": 974573936,
-          "monsterWins": 348719,
+          "value": 974599402,
+          "experience": 974599402,
+          "monsterWins": 348725,
           "playerWins": 944
         },
         {
-          "rank": 20,
+          "rank": 22,
           "name": "MAX PAYNE",
           "level": 15,
           "value": 973251291,
@@ -2033,25 +2051,34 @@
           "playerWins": 878
         },
         {
-          "rank": 21,
+          "rank": 23,
           "name": "InDigo",
           "level": 15,
-          "value": 916562303,
-          "experience": 916562303,
-          "monsterWins": 198923,
+          "value": 916577974,
+          "experience": 916577974,
+          "monsterWins": 198989,
           "playerWins": 1239
         },
         {
-          "rank": 22,
+          "rank": 24,
+          "name": "Ведьмак",
+          "level": 15,
+          "value": 897067363,
+          "experience": 897067363,
+          "monsterWins": 190843,
+          "playerWins": 2150
+        },
+        {
+          "rank": 25,
           "name": "Euphoria",
           "level": 15,
-          "value": 876412154,
-          "experience": 876412154,
-          "monsterWins": 172800,
+          "value": 876651848,
+          "experience": 876651848,
+          "monsterWins": 172855,
           "playerWins": 2069
         },
         {
-          "rank": 23,
+          "rank": 26,
           "name": "KITANA",
           "level": 15,
           "value": 736041749,
@@ -2060,16 +2087,16 @@
           "playerWins": 1398
         },
         {
-          "rank": 24,
+          "rank": 27,
           "name": "Я человек",
           "level": 14,
-          "value": 666605508,
-          "experience": 666605508,
-          "monsterWins": 274785,
+          "value": 666618842,
+          "experience": 666618842,
+          "monsterWins": 274791,
           "playerWins": 177
         },
         {
-          "rank": 25,
+          "rank": 28,
           "name": "bossmaze14",
           "level": 14,
           "value": 655360000,
@@ -2078,7 +2105,7 @@
           "playerWins": 0
         },
         {
-          "rank": 26,
+          "rank": 29,
           "name": "Pantera",
           "level": 14,
           "value": 625236432,
@@ -2087,7 +2114,7 @@
           "playerWins": 1657
         },
         {
-          "rank": 27,
+          "rank": 30,
           "name": "Serg",
           "level": 14,
           "value": 595407967,
@@ -2096,25 +2123,25 @@
           "playerWins": 2073
         },
         {
-          "rank": 28,
+          "rank": 31,
           "name": "Партизан",
           "level": 14,
-          "value": 535204407,
-          "experience": 535204407,
-          "monsterWins": 195034,
+          "value": 535235464,
+          "experience": 535235464,
+          "monsterWins": 195052,
           "playerWins": 120
         },
         {
-          "rank": 29,
+          "rank": 32,
           "name": "Fistashka",
           "level": 14,
-          "value": 510656341,
-          "experience": 510656341,
+          "value": 510678647,
+          "experience": 510678647,
           "monsterWins": 183019,
           "playerWins": 770
         },
         {
-          "rank": 30,
+          "rank": 33,
           "name": "Topfer",
           "level": 14,
           "value": 500619977,
@@ -2123,7 +2150,7 @@
           "playerWins": 3179
         },
         {
-          "rank": 31,
+          "rank": 34,
           "name": "Pretty",
           "level": 14,
           "value": 478974771,
@@ -2132,16 +2159,16 @@
           "playerWins": 1803
         },
         {
-          "rank": 32,
+          "rank": 35,
           "name": "Крикс",
           "level": 14,
-          "value": 473901903,
-          "experience": 473901903,
-          "monsterWins": 152642,
+          "value": 474198791,
+          "experience": 474198791,
+          "monsterWins": 152824,
           "playerWins": 1104
         },
         {
-          "rank": 33,
+          "rank": 36,
           "name": "ЭХО",
           "level": 14,
           "value": 416604223,
@@ -2150,7 +2177,7 @@
           "playerWins": 1593
         },
         {
-          "rank": 34,
+          "rank": 37,
           "name": "Chuma20veka",
           "level": 14,
           "value": 379177637,
@@ -2159,7 +2186,7 @@
           "playerWins": 1925
         },
         {
-          "rank": 35,
+          "rank": 38,
           "name": "bossmaze13",
           "level": 13,
           "value": 327360000,
@@ -2168,7 +2195,7 @@
           "playerWins": 0
         },
         {
-          "rank": 36,
+          "rank": 39,
           "name": "EMYNATOR",
           "level": 13,
           "value": 284324715,
@@ -2177,7 +2204,7 @@
           "playerWins": 3643
         },
         {
-          "rank": 37,
+          "rank": 40,
           "name": "serg13",
           "level": 13,
           "value": 269714064,
@@ -2186,16 +2213,16 @@
           "playerWins": 1026
         },
         {
-          "rank": 38,
+          "rank": 41,
           "name": "marlllboro",
           "level": 13,
-          "value": 233049907,
-          "experience": 233049907,
+          "value": 233189907,
+          "experience": 233189907,
           "monsterWins": 56098,
           "playerWins": 125
         },
         {
-          "rank": 39,
+          "rank": 42,
           "name": "Викки",
           "level": 13,
           "value": 219773651,
@@ -2204,25 +2231,16 @@
           "playerWins": 23
         },
         {
-          "rank": 40,
+          "rank": 43,
           "name": "Лень",
           "level": 13,
-          "value": 212460325,
-          "experience": 212460325,
-          "monsterWins": 234151,
+          "value": 212876080,
+          "experience": 212876080,
+          "monsterWins": 234381,
           "playerWins": 1947
         },
         {
-          "rank": 41,
-          "name": "FaLLeN",
-          "level": 13,
-          "value": 201716758,
-          "experience": 201716758,
-          "monsterWins": 109263,
-          "playerWins": 327
-        },
-        {
-          "rank": 42,
+          "rank": 44,
           "name": "Orka",
           "level": 13,
           "value": 194486686,
@@ -2231,16 +2249,16 @@
           "playerWins": 843
         },
         {
-          "rank": 43,
+          "rank": 45,
           "name": "Hanibal",
           "level": 13,
-          "value": 194218342,
-          "experience": 194218342,
-          "monsterWins": 98195,
+          "value": 194230334,
+          "experience": 194230334,
+          "monsterWins": 98265,
           "playerWins": 1442
         },
         {
-          "rank": 44,
+          "rank": 46,
           "name": "Двоешник",
           "level": 13,
           "value": 183965653,
@@ -2249,30 +2267,12 @@
           "playerWins": 1893
         },
         {
-          "rank": 45,
-          "name": "Tequila",
-          "level": 12,
-          "value": 173733840,
-          "experience": 173733840,
-          "monsterWins": 300799,
-          "playerWins": 2423
-        },
-        {
-          "rank": 46,
-          "name": "oFFWhite",
-          "level": 12,
-          "value": 169580509,
-          "experience": 169580509,
-          "monsterWins": 123610,
-          "playerWins": 3642
-        },
-        {
           "rank": 47,
           "name": "ФКСПАРТАK",
           "level": 12,
-          "value": 156018875,
-          "experience": 156018875,
-          "monsterWins": 104123,
+          "value": 156054712,
+          "experience": 156054712,
+          "monsterWins": 104124,
           "playerWins": 1726
         },
         {
@@ -2315,22 +2315,13 @@
           "rank": 52,
           "name": "Takezo",
           "level": 12,
-          "value": 138010335,
-          "experience": 138010335,
-          "monsterWins": 91082,
+          "value": 138069784,
+          "experience": 138069784,
+          "monsterWins": 91093,
           "playerWins": 2897
         },
         {
           "rank": 53,
-          "name": "Gudini",
-          "level": 12,
-          "value": 120976360,
-          "experience": 120976360,
-          "monsterWins": 132849,
-          "playerWins": 756
-        },
-        {
-          "rank": 54,
           "name": "eugen_pos",
           "level": 12,
           "value": 120095576,
@@ -2339,7 +2330,7 @@
           "playerWins": 3128
         },
         {
-          "rank": 55,
+          "rank": 54,
           "name": "IhorU",
           "level": 12,
           "value": 119919354,
@@ -2348,7 +2339,7 @@
           "playerWins": 723
         },
         {
-          "rank": 56,
+          "rank": 55,
           "name": "Эйлин",
           "level": 12,
           "value": 118764759,
@@ -2357,7 +2348,7 @@
           "playerWins": 2090
         },
         {
-          "rank": 57,
+          "rank": 56,
           "name": "Dillinger",
           "level": 12,
           "value": 116967533,
@@ -2366,7 +2357,7 @@
           "playerWins": 2467
         },
         {
-          "rank": 58,
+          "rank": 57,
           "name": "Храброе сердце",
           "level": 12,
           "value": 114988391,
@@ -2375,7 +2366,7 @@
           "playerWins": 2536
         },
         {
-          "rank": 59,
+          "rank": 58,
           "name": "МАСКА",
           "level": 12,
           "value": 110842907,
@@ -2384,25 +2375,25 @@
           "playerWins": 1626
         },
         {
-          "rank": 60,
+          "rank": 59,
           "name": "CJIECAPb",
           "level": 12,
-          "value": 103271621,
-          "experience": 103271621,
-          "monsterWins": 12087,
+          "value": 103311575,
+          "experience": 103311575,
+          "monsterWins": 12096,
           "playerWins": 3462
         },
         {
-          "rank": 61,
+          "rank": 60,
           "name": "SubZero",
           "level": 12,
-          "value": 103014283,
-          "experience": 103014283,
-          "monsterWins": 77096,
-          "playerWins": 1422
+          "value": 103150222,
+          "experience": 103150222,
+          "monsterWins": 77232,
+          "playerWins": 1423
         },
         {
-          "rank": 62,
+          "rank": 61,
           "name": "Дон Алессандро",
           "level": 12,
           "value": 99441092,
@@ -2411,7 +2402,7 @@
           "playerWins": 429
         },
         {
-          "rank": 63,
+          "rank": 62,
           "name": "Jkee_Jkee",
           "level": 12,
           "value": 91381167,
@@ -2420,7 +2411,7 @@
           "playerWins": 0
         },
         {
-          "rank": 64,
+          "rank": 63,
           "name": "WhiTe",
           "level": 11,
           "value": 89518250,
@@ -2429,7 +2420,7 @@
           "playerWins": 1329
         },
         {
-          "rank": 65,
+          "rank": 64,
           "name": "Allania",
           "level": 11,
           "value": 83046386,
@@ -2438,16 +2429,7 @@
           "playerWins": 739
         },
         {
-          "rank": 66,
-          "name": "Бабай",
-          "level": 11,
-          "value": 82132757,
-          "experience": 82132757,
-          "monsterWins": 73096,
-          "playerWins": 1666
-        },
-        {
-          "rank": 67,
+          "rank": 65,
           "name": "Свободный монстр_11",
           "level": 11,
           "value": 81360000,
@@ -2456,7 +2438,7 @@
           "playerWins": 0
         },
         {
-          "rank": 68,
+          "rank": 66,
           "name": "ЛиН Орк",
           "level": 11,
           "value": 81228046,
@@ -2465,16 +2447,16 @@
           "playerWins": 535
         },
         {
-          "rank": 69,
+          "rank": 67,
           "name": "белый вепрь",
           "level": 11,
-          "value": 78904951,
-          "experience": 78904951,
+          "value": 78904960,
+          "experience": 78904960,
           "monsterWins": 95476,
           "playerWins": 15
         },
         {
-          "rank": 70,
+          "rank": 68,
           "name": "BlackGeneral",
           "level": 11,
           "value": 78256726,
@@ -2483,7 +2465,7 @@
           "playerWins": 1007
         },
         {
-          "rank": 71,
+          "rank": 69,
           "name": "melnikov",
           "level": 11,
           "value": 77684658,
@@ -2492,25 +2474,25 @@
           "playerWins": 784
         },
         {
-          "rank": 72,
+          "rank": 70,
           "name": "CoMeBaCk",
           "level": 11,
-          "value": 72270740,
-          "experience": 72270740,
-          "monsterWins": 49776,
+          "value": 72284345,
+          "experience": 72284345,
+          "monsterWins": 49786,
           "playerWins": 549
         },
         {
-          "rank": 73,
+          "rank": 71,
           "name": "Bukashka",
           "level": 11,
-          "value": 69703886,
-          "experience": 69703886,
+          "value": 69793512,
+          "experience": 69793512,
           "monsterWins": 29383,
           "playerWins": 1875
         },
         {
-          "rank": 74,
+          "rank": 72,
           "name": "АйринС",
           "level": 11,
           "value": 69504322,
@@ -2519,7 +2501,7 @@
           "playerWins": 580
         },
         {
-          "rank": 75,
+          "rank": 73,
           "name": "как не крути",
           "level": 11,
           "value": 69164069,
@@ -2528,7 +2510,7 @@
           "playerWins": 1365
         },
         {
-          "rank": 76,
+          "rank": 74,
           "name": "терминатор73",
           "level": 11,
           "value": 67373582,
@@ -2537,7 +2519,7 @@
           "playerWins": 1146
         },
         {
-          "rank": 77,
+          "rank": 75,
           "name": "K9000",
           "level": 11,
           "value": 63334467,
@@ -2546,7 +2528,7 @@
           "playerWins": 455
         },
         {
-          "rank": 78,
+          "rank": 76,
           "name": "Стьюи",
           "level": 11,
           "value": 62411621,
@@ -2555,25 +2537,16 @@
           "playerWins": 2994
         },
         {
-          "rank": 79,
-          "name": "Таракашка",
-          "level": 11,
-          "value": 61694593,
-          "experience": 61694593,
-          "monsterWins": 133960,
-          "playerWins": 1299
-        },
-        {
-          "rank": 80,
+          "rank": 77,
           "name": "Nimona",
           "level": 11,
-          "value": 59410198,
-          "experience": 59410198,
-          "monsterWins": 55137,
+          "value": 59418154,
+          "experience": 59418154,
+          "monsterWins": 55152,
           "playerWins": 160
         },
         {
-          "rank": 81,
+          "rank": 78,
           "name": "Ice",
           "level": 11,
           "value": 59164351,
@@ -2582,7 +2555,7 @@
           "playerWins": 3033
         },
         {
-          "rank": 82,
+          "rank": 79,
           "name": "аномалька",
           "level": 11,
           "value": 53989586,
@@ -2591,7 +2564,7 @@
           "playerWins": 2265
         },
         {
-          "rank": 83,
+          "rank": 80,
           "name": "SheWolf",
           "level": 11,
           "value": 53157580,
@@ -2600,7 +2573,7 @@
           "playerWins": 73
         },
         {
-          "rank": 84,
+          "rank": 81,
           "name": "Cherry",
           "level": 11,
           "value": 52656373,
@@ -2609,7 +2582,7 @@
           "playerWins": 1179
         },
         {
-          "rank": 85,
+          "rank": 82,
           "name": "Mentalist",
           "level": 11,
           "value": 52107237,
@@ -2618,7 +2591,7 @@
           "playerWins": 608
         },
         {
-          "rank": 86,
+          "rank": 83,
           "name": "Death",
           "level": 11,
           "value": 51295974,
@@ -2627,7 +2600,7 @@
           "playerWins": 1423
         },
         {
-          "rank": 87,
+          "rank": 84,
           "name": "Vazilin",
           "level": 11,
           "value": 50198822,
@@ -2636,16 +2609,16 @@
           "playerWins": 2713
         },
         {
-          "rank": 88,
+          "rank": 85,
           "name": "sinful",
           "level": 11,
-          "value": 49941112,
-          "experience": 49941112,
-          "monsterWins": 211793,
-          "playerWins": 4253
+          "value": 49961147,
+          "experience": 49961147,
+          "monsterWins": 211907,
+          "playerWins": 4254
         },
         {
-          "rank": 89,
+          "rank": 86,
           "name": "Сладкий Грех",
           "level": 11,
           "value": 49500352,
@@ -2654,7 +2627,7 @@
           "playerWins": 994
         },
         {
-          "rank": 90,
+          "rank": 87,
           "name": "МРАЗОТА",
           "level": 11,
           "value": 49461746,
@@ -2663,7 +2636,7 @@
           "playerWins": 190
         },
         {
-          "rank": 91,
+          "rank": 88,
           "name": "Pilar",
           "level": 11,
           "value": 47691446,
@@ -2672,7 +2645,7 @@
           "playerWins": 227
         },
         {
-          "rank": 92,
+          "rank": 89,
           "name": "Гаденыш",
           "level": 11,
           "value": 47034894,
@@ -2681,7 +2654,7 @@
           "playerWins": 68
         },
         {
-          "rank": 93,
+          "rank": 90,
           "name": "Мора",
           "level": 11,
           "value": 46892975,
@@ -2690,16 +2663,25 @@
           "playerWins": 540
         },
         {
-          "rank": 94,
+          "rank": 91,
           "name": "масенький",
           "level": 11,
-          "value": 45687759,
-          "experience": 45687759,
+          "value": 45701597,
+          "experience": 45701597,
           "monsterWins": 69530,
           "playerWins": 433
         },
         {
-          "rank": 95,
+          "rank": 92,
+          "name": "FaLLeN",
+          "level": 11,
+          "value": 45580900,
+          "experience": 45580900,
+          "monsterWins": 109270,
+          "playerWins": 327
+        },
+        {
+          "rank": 93,
           "name": "Люцифер",
           "level": 10,
           "value": 44801563,
@@ -2708,7 +2690,7 @@
           "playerWins": 4776
         },
         {
-          "rank": 96,
+          "rank": 94,
           "name": "Броня",
           "level": 10,
           "value": 44501330,
@@ -2717,7 +2699,7 @@
           "playerWins": 990
         },
         {
-          "rank": 97,
+          "rank": 95,
           "name": "Библиотекарь",
           "level": 10,
           "value": 44048999,
@@ -2726,16 +2708,25 @@
           "playerWins": 98
         },
         {
-          "rank": 98,
-          "name": "Гарпий",
+          "rank": 96,
+          "name": "Gudini",
           "level": 10,
-          "value": 41635963,
-          "experience": 41635963,
-          "monsterWins": 24070,
-          "playerWins": 1202
+          "value": 42847163,
+          "experience": 42847163,
+          "monsterWins": 133054,
+          "playerWins": 756
         },
         {
-          "rank": 99,
+          "rank": 97,
+          "name": "Гарпий",
+          "level": 10,
+          "value": 41672328,
+          "experience": 41672328,
+          "monsterWins": 24070,
+          "playerWins": 1204
+        },
+        {
+          "rank": 98,
           "name": "Empress",
           "level": 10,
           "value": 41128258,
@@ -2744,16 +2735,16 @@
           "playerWins": 3019
         },
         {
-          "rank": 100,
+          "rank": 99,
           "name": "Тьма",
           "level": 10,
-          "value": 40927578,
-          "experience": 40927578,
+          "value": 40966992,
+          "experience": 40966992,
           "monsterWins": 152796,
           "playerWins": 1202
         },
         {
-          "rank": 101,
+          "rank": 100,
           "name": "Серж",
           "level": 10,
           "value": 40577192,
@@ -2762,7 +2753,7 @@
           "playerWins": 25
         },
         {
-          "rank": 102,
+          "rank": 101,
           "name": "Spartak",
           "level": 10,
           "value": 40138064,
@@ -2771,7 +2762,7 @@
           "playerWins": 668
         },
         {
-          "rank": 103,
+          "rank": 102,
           "name": "russ7707",
           "level": 10,
           "value": 39643990,
@@ -2780,7 +2771,7 @@
           "playerWins": 1272
         },
         {
-          "rank": 104,
+          "rank": 103,
           "name": "Клеопатра",
           "level": 10,
           "value": 39570987,
@@ -2789,7 +2780,7 @@
           "playerWins": 724
         },
         {
-          "rank": 105,
+          "rank": 104,
           "name": "S_A_U_R_O_N",
           "level": 10,
           "value": 39338236,
@@ -2798,7 +2789,7 @@
           "playerWins": 944
         },
         {
-          "rank": 106,
+          "rank": 105,
           "name": "XALK",
           "level": 10,
           "value": 38586919,
@@ -2807,7 +2798,7 @@
           "playerWins": 1455
         },
         {
-          "rank": 107,
+          "rank": 106,
           "name": "kamazik",
           "level": 10,
           "value": 38032000,
@@ -2816,7 +2807,7 @@
           "playerWins": 2055
         },
         {
-          "rank": 108,
+          "rank": 107,
           "name": "Tutti_Frutti",
           "level": 10,
           "value": 37427073,
@@ -2825,13 +2816,22 @@
           "playerWins": 1043
         },
         {
-          "rank": 109,
+          "rank": 108,
           "name": "LOG_DOG",
           "level": 10,
           "value": 37363062,
           "experience": 37363062,
           "monsterWins": 14420,
           "playerWins": 1498
+        },
+        {
+          "rank": 109,
+          "name": "oFFWhite",
+          "level": 10,
+          "value": 36985617,
+          "experience": 36985617,
+          "monsterWins": 123758,
+          "playerWins": 3643
         },
         {
           "rank": 110,
@@ -2855,9 +2855,9 @@
           "rank": 112,
           "name": "Горлум",
           "level": 10,
-          "value": 35133792,
-          "experience": 35133792,
-          "monsterWins": 26814,
+          "value": 35134404,
+          "experience": 35134404,
+          "monsterWins": 26816,
           "playerWins": 1180
         },
         {
@@ -2891,31 +2891,22 @@
           "rank": 116,
           "name": "Антип",
           "level": 10,
-          "value": 33649842,
-          "experience": 33649842,
-          "monsterWins": 44619,
+          "value": 33659304,
+          "experience": 33659304,
+          "monsterWins": 44626,
           "playerWins": 2404
         },
         {
           "rank": 117,
-          "name": "Ведьмак",
-          "level": 10,
-          "value": 33613413,
-          "experience": 33613413,
-          "monsterWins": 190776,
-          "playerWins": 2150
-        },
-        {
-          "rank": 118,
           "name": "Юнона",
           "level": 10,
-          "value": 33233536,
-          "experience": 33233536,
-          "monsterWins": 26785,
+          "value": 33233947,
+          "experience": 33233947,
+          "monsterWins": 26786,
           "playerWins": 615
         },
         {
-          "rank": 119,
+          "rank": 118,
           "name": "Винни Пух",
           "level": 10,
           "value": 31187774,
@@ -2924,7 +2915,7 @@
           "playerWins": 621
         },
         {
-          "rank": 120,
+          "rank": 119,
           "name": "тедо 1",
           "level": 10,
           "value": 31088790,
@@ -2933,7 +2924,7 @@
           "playerWins": 2097
         },
         {
-          "rank": 121,
+          "rank": 120,
           "name": "Prophet",
           "level": 10,
           "value": 29954666,
@@ -2942,16 +2933,16 @@
           "playerWins": 510
         },
         {
-          "rank": 122,
+          "rank": 121,
           "name": "Ежик в разрезе",
           "level": 10,
-          "value": 28926371,
-          "experience": 28926371,
+          "value": 28980371,
+          "experience": 28980371,
           "monsterWins": 13255,
           "playerWins": 1083
         },
         {
-          "rank": 123,
+          "rank": 122,
           "name": "АреоН",
           "level": 10,
           "value": 28797056,
@@ -2960,13 +2951,22 @@
           "playerWins": 1018
         },
         {
-          "rank": 124,
+          "rank": 123,
           "name": "ко4евник",
           "level": 10,
           "value": 27809117,
           "experience": 27809117,
           "monsterWins": 14033,
           "playerWins": 880
+        },
+        {
+          "rank": 124,
+          "name": "songre",
+          "level": 10,
+          "value": 27689270,
+          "experience": 27689270,
+          "monsterWins": 31402,
+          "playerWins": 704
         },
         {
           "rank": 125,
@@ -2979,15 +2979,6 @@
         },
         {
           "rank": 126,
-          "name": "songre",
-          "level": 10,
-          "value": 27634853,
-          "experience": 27634853,
-          "monsterWins": 31400,
-          "playerWins": 704
-        },
-        {
-          "rank": 127,
           "name": "Сайонара",
           "level": 10,
           "value": 27064632,
@@ -2996,7 +2987,7 @@
           "playerWins": 2309
         },
         {
-          "rank": 128,
+          "rank": 127,
           "name": "DeFoRmeD",
           "level": 10,
           "value": 27053219,
@@ -3005,7 +2996,7 @@
           "playerWins": 842
         },
         {
-          "rank": 129,
+          "rank": 128,
           "name": "Enjoyfen",
           "level": 10,
           "value": 26972959,
@@ -3014,7 +3005,7 @@
           "playerWins": 1548
         },
         {
-          "rank": 130,
+          "rank": 129,
           "name": "яверт",
           "level": 10,
           "value": 26952272,
@@ -3023,7 +3014,7 @@
           "playerWins": 332
         },
         {
-          "rank": 131,
+          "rank": 130,
           "name": "Dark Lord",
           "level": 10,
           "value": 26523399,
@@ -3032,7 +3023,7 @@
           "playerWins": 309
         },
         {
-          "rank": 132,
+          "rank": 131,
           "name": "cadilacmd",
           "level": 10,
           "value": 26395507,
@@ -3041,25 +3032,25 @@
           "playerWins": 2554
         },
         {
-          "rank": 133,
+          "rank": 132,
           "name": "Zhulik",
           "level": 10,
-          "value": 25546485,
-          "experience": 25546485,
-          "monsterWins": 11383,
+          "value": 25551114,
+          "experience": 25551114,
+          "monsterWins": 11394,
           "playerWins": 650
         },
         {
-          "rank": 134,
+          "rank": 133,
           "name": "Nik",
           "level": 10,
-          "value": 25537170,
-          "experience": 25537170,
-          "monsterWins": 11076,
-          "playerWins": 907
+          "value": 25550532,
+          "experience": 25550532,
+          "monsterWins": 11079,
+          "playerWins": 908
         },
         {
-          "rank": 135,
+          "rank": 134,
           "name": "Lesik",
           "level": 10,
           "value": 24993435,
@@ -3068,7 +3059,7 @@
           "playerWins": 471
         },
         {
-          "rank": 136,
+          "rank": 135,
           "name": "Волчонок",
           "level": 10,
           "value": 23255469,
@@ -3077,7 +3068,7 @@
           "playerWins": 1210
         },
         {
-          "rank": 137,
+          "rank": 136,
           "name": "на удаление26_06_26",
           "level": 10,
           "value": 22999508,
@@ -3086,7 +3077,7 @@
           "playerWins": 704
         },
         {
-          "rank": 138,
+          "rank": 137,
           "name": "VIPShima UA",
           "level": 10,
           "value": 22862438,
@@ -3095,7 +3086,7 @@
           "playerWins": 363
         },
         {
-          "rank": 139,
+          "rank": 138,
           "name": "Coby",
           "level": 10,
           "value": 22782556,
@@ -3104,7 +3095,7 @@
           "playerWins": 169
         },
         {
-          "rank": 140,
+          "rank": 139,
           "name": "Светуля",
           "level": 10,
           "value": 22336122,
@@ -3113,7 +3104,7 @@
           "playerWins": 35
         },
         {
-          "rank": 141,
+          "rank": 140,
           "name": "gae4ka",
           "level": 10,
           "value": 22231468,
@@ -3122,7 +3113,7 @@
           "playerWins": 2335
         },
         {
-          "rank": 142,
+          "rank": 141,
           "name": "bolt1k",
           "level": 10,
           "value": 22125646,
@@ -3131,13 +3122,22 @@
           "playerWins": 3662
         },
         {
-          "rank": 143,
-          "name": "ЗлобныйСуслик",
+          "rank": 142,
+          "name": "MoNiKa",
           "level": 10,
-          "value": 21939205,
-          "experience": 21939205,
-          "monsterWins": 14337,
-          "playerWins": 827
+          "value": 22125228,
+          "experience": 22125228,
+          "monsterWins": 22754,
+          "playerWins": 157
+        },
+        {
+          "rank": 143,
+          "name": "Бабай",
+          "level": 10,
+          "value": 21761059,
+          "experience": 21761059,
+          "monsterWins": 73096,
+          "playerWins": 1666
         },
         {
           "rank": 144,
@@ -3170,9 +3170,9 @@
           "rank": 147,
           "name": "Безликий",
           "level": 9,
-          "value": 20560657,
-          "experience": 20560657,
-          "monsterWins": 84856,
+          "value": 20643724,
+          "experience": 20643724,
+          "monsterWins": 84997,
           "playerWins": 723
         },
         {
@@ -3188,8 +3188,8 @@
           "rank": 149,
           "name": "Бродяга",
           "level": 9,
-          "value": 20404851,
-          "experience": 20404851,
+          "value": 20405001,
+          "experience": 20405001,
           "monsterWins": 2279,
           "playerWins": 1
         },
@@ -3213,6 +3213,15 @@
         },
         {
           "rank": 152,
+          "name": "Marishka",
+          "level": 9,
+          "value": 19023682,
+          "experience": 19023682,
+          "monsterWins": 5598,
+          "playerWins": 4
+        },
+        {
+          "rank": 153,
           "name": "Medved76",
           "level": 9,
           "value": 18953653,
@@ -3221,22 +3230,13 @@
           "playerWins": 864
         },
         {
-          "rank": 153,
+          "rank": 154,
           "name": "Mina Stirit",
           "level": 9,
           "value": 18953110,
           "experience": 18953110,
           "monsterWins": 11298,
           "playerWins": 351
-        },
-        {
-          "rank": 154,
-          "name": "Marishka",
-          "level": 9,
-          "value": 18943744,
-          "experience": 18943744,
-          "monsterWins": 5425,
-          "playerWins": 4
         },
         {
           "rank": 155,
@@ -3260,9 +3260,9 @@
           "rank": 157,
           "name": "skytango",
           "level": 9,
-          "value": 18380952,
-          "experience": 18380952,
-          "monsterWins": 14593,
+          "value": 18383915,
+          "experience": 18383915,
+          "monsterWins": 14601,
           "playerWins": 831
         },
         {
@@ -3314,9 +3314,9 @@
           "rank": 163,
           "name": "Альф",
           "level": 9,
-          "value": 17511082,
-          "experience": 17511082,
-          "monsterWins": 36885,
+          "value": 17519766,
+          "experience": 17519766,
+          "monsterWins": 36928,
           "playerWins": 1525
         },
         {
@@ -3431,8 +3431,8 @@
           "rank": 176,
           "name": "Skullreaper",
           "level": 9,
-          "value": 14650866,
-          "experience": 14650866,
+          "value": 14662971,
+          "experience": 14662971,
           "monsterWins": 13937,
           "playerWins": 393
         },
@@ -3575,9 +3575,9 @@
           "rank": 192,
           "name": "Умницa",
           "level": 9,
-          "value": 11680393,
-          "experience": 11680393,
-          "monsterWins": 7797,
+          "value": 11690210,
+          "experience": 11690210,
+          "monsterWins": 7819,
           "playerWins": 22
         },
         {
@@ -3620,9 +3620,9 @@
           "rank": 197,
           "name": "Чудик",
           "level": 9,
-          "value": 10674197,
-          "experience": 10674197,
-          "monsterWins": 87140,
+          "value": 10684544,
+          "experience": 10684544,
+          "monsterWins": 87180,
           "playerWins": 1026
         },
         {
@@ -3647,8 +3647,8 @@
           "rank": 200,
           "name": "Диметрия",
           "level": 9,
-          "value": 10464294,
-          "experience": 10464294,
+          "value": 10470548,
+          "experience": 10470548,
           "monsterWins": 2342,
           "playerWins": 184
         }

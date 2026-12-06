@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-06T11:51:20.466Z",
+  "createdAt": "2026-12-06T22:31:22.476Z",
   "players": [
     {
       "cuid": "7939",
@@ -1390,6 +1390,12 @@
           "name": "Букварь (2021)",
           "imageUrl": "https://dm-game.com/layout/all/subject/achievement/3/bukvar2021.png",
           "category": "research"
+        },
+        {
+          "id": "/layout/all/subject/achievement/4/shadow2.gif",
+          "name": "Мастер леса теней",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/4/shadow2.gif",
+          "category": "underground"
         },
         {
           "id": "/layout/all/subject/achievement/2/zaklinatel.gif",
@@ -16426,6 +16432,12 @@
           "name": "Дневник",
           "imageUrl": "https://dm-game.com/layout/all/subject/achievement/3/dnevnik.png",
           "category": "research"
+        },
+        {
+          "id": "/layout/all/subject/achievement/4/shadow2.gif",
+          "name": "Мастер леса теней",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/4/shadow2.gif",
+          "category": "underground"
         },
         {
           "id": "/layout/all/subject/achievement/2/smith.gif",
