@@ -1,5 +1,63 @@
 [
   {
+    "id": "3646806a-b90b-44ae-9cd2-1baf7bc39942",
+    "syncId": "2026-12-10T18:09:04.658Z",
+    "createdAt": "2026-12-10T18:09:04.658Z",
+    "scope": "clans",
+    "type": "player_left_clan",
+    "characterId": "10420",
+    "characterName": "InDigo",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=10420",
+    "clanId": "279",
+    "clanName": "Mercenaries"
+  },
+  {
+    "id": "37ffc876-efa3-4726-adcc-9d02c917808a",
+    "syncId": "2026-12-10T18:09:04.658Z",
+    "createdAt": "2026-12-10T18:09:04.658Z",
+    "scope": "clans",
+    "type": "player_joined_clan",
+    "characterId": "10420",
+    "characterName": "InDigo",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=10420",
+    "clanId": "200",
+    "clanName": "Грезы Единорога"
+  },
+  {
+    "id": "47df0cd9-d288-43b2-af7f-b2af7b213999",
+    "syncId": "2026-12-10T18:09:04.658Z",
+    "createdAt": "2026-12-10T18:09:04.658Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "8203",
+    "characterName": "Dark_Hunter",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=8203",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/2/collector.gif",
+        "name": "Мастер собиратель",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/collector.gif",
+        "category": "profession"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
+    "id": "4895a885-8283-4148-8b9f-3192a3fb20c9",
+    "syncId": "2026-12-10T18:09:04.658Z",
+    "createdAt": "2026-12-10T18:09:04.658Z",
+    "scope": "clans",
+    "type": "player_level_up",
+    "characterId": "29426",
+    "characterName": "Astra",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=29426",
+    "clanId": "",
+    "clanName": "",
+    "oldLevel": 4,
+    "newLevel": 5
+  },
+  {
     "id": "e9f408b0-869c-428b-a4f6-c06574d6d53a",
     "syncId": "2026-12-09T01:27:13.172Z",
     "createdAt": "2026-12-09T01:27:13.172Z",

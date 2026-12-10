@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-09T16:32:55.774Z",
+  "createdAt": "2026-12-10T18:09:04.658Z",
   "players": [
     {
       "cuid": "7939",
@@ -10833,9 +10833,9 @@
       "nick": "InDigo",
       "level": 15,
       "reincarnationLevel": 12,
-      "clanId": "279",
-      "clanName": "Mercenaries",
-      "position": "Лучший охотник",
+      "clanId": "200",
+      "clanName": "Грезы Единорога",
+      "position": "Sueg",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=10420",
       "marriageKnown": true,
       "marriagePartner": "Euphoria",
@@ -36639,6 +36639,12 @@
       "marriageSince": "",
       "achievements": [
         {
+          "id": "/layout/all/subject/achievement/2/collector.gif",
+          "name": "Мастер собиратель",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/collector.gif",
+          "category": "profession"
+        },
+        {
           "id": "/layout/all/subject/achievement/3/getter.gif",
           "name": "Добытчик",
           "imageUrl": "https://dm-game.com/layout/all/subject/achievement/3/getter.gif",
@@ -36791,7 +36797,7 @@
     {
       "cuid": "29426",
       "nick": "Astra",
-      "level": 4,
+      "level": 5,
       "reincarnationLevel": null,
       "clanId": "",
       "clanName": "",
@@ -37764,7 +37770,7 @@
         "426533",
         "413823",
         "412561",
-        "452828",
+        "2176463",
         "457621",
         "432039",
         "457618"
@@ -39017,7 +39023,6 @@
     {
       "owner": "Я человек",
       "itemIds": [
-        "358348",
         "392010",
         "392011",
         "392464",
@@ -39025,7 +39030,6 @@
         "588431"
       ],
       "itemNames": [
-        "Нежный бриз",
         "Нежный бриз",
         "Нежный бриз",
         "Нежный бриз",
@@ -40428,6 +40432,7 @@
     {
       "owner": "sinful",
       "itemIds": [
+        "2176148",
         "321198",
         "368457",
         "379522",
@@ -40452,6 +40457,7 @@
         "390935"
       ],
       "itemNames": [
+        "Bloody Step(Зч)(+6 силы)",
         "Bow of the Deadlands(Мд)(+12)",
         "Bracers of the Dark Heart(Мд)",
         "Butchers Grin(Мд)(+15)",
