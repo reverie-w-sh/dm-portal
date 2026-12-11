@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-10T18:09:04.658Z",
+  "createdAt": "2026-12-11T19:31:59.867Z",
   "players": [
     {
       "cuid": "7939",
@@ -36911,12 +36911,40 @@
     {
       "cuid": "32414",
       "nick": "REGA",
-      "level": 4,
+      "level": 5,
       "reincarnationLevel": null,
       "clanId": "",
       "clanName": "",
       "position": "",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32414",
+      "marriageKnown": true,
+      "marriagePartner": "",
+      "marriageSince": "",
+      "achievements": []
+    },
+    {
+      "cuid": "32260",
+      "nick": "Сексипопа",
+      "level": 4,
+      "reincarnationLevel": null,
+      "clanId": "",
+      "clanName": "",
+      "position": "",
+      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32260",
+      "marriageKnown": true,
+      "marriagePartner": "",
+      "marriageSince": "",
+      "achievements": []
+    },
+    {
+      "cuid": "32462",
+      "nick": "имя",
+      "level": 4,
+      "reincarnationLevel": null,
+      "clanId": "232",
+      "clanName": "Падшие и Ангелы",
+      "position": "",
+      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32462",
       "marriageKnown": true,
       "marriagePartner": "",
       "marriageSince": "",
