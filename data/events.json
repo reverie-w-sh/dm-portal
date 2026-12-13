@@ -1,5 +1,25 @@
 [
   {
+    "id": "ae096133-ad94-48e5-98dc-85f4ec66aa52",
+    "syncId": "2026-12-13T17:34:22.780Z",
+    "createdAt": "2026-12-13T17:34:22.780Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "9727",
+    "characterName": "Marishka",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=9727",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/2/begun.gif",
+        "name": "Мастер бегун",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/begun.gif",
+        "category": "profession"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
     "id": "bbfb6217-c416-4080-af15-f3e882085f6a",
     "syncId": "2026-12-12T18:07:43.818Z",
     "createdAt": "2026-12-12T18:07:43.818Z",

@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-12T18:07:43.818Z",
+  "createdAt": "2026-12-13T17:34:22.780Z",
   "players": [
     {
       "cuid": "7939",
@@ -19366,6 +19366,12 @@
           "name": "Букварь (2023)",
           "imageUrl": "https://dm-game.com/layout/all/subject/achievement/3/bukvar2023.gif",
           "category": "research"
+        },
+        {
+          "id": "/layout/all/subject/achievement/2/begun.gif",
+          "name": "Мастер бегун",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/begun.gif",
+          "category": "profession"
         }
       ]
     },
