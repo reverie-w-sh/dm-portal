@@ -1,5 +1,39 @@
 [
   {
+    "id": "ba385a43-22d4-4ff9-8307-65c7d55a6215",
+    "syncId": "2026-12-14T19:09:00.092Z",
+    "createdAt": "2026-12-14T19:09:00.092Z",
+    "scope": "clans",
+    "type": "player_level_up",
+    "characterId": "1439",
+    "characterName": "агапит",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=1439",
+    "clanId": "206",
+    "clanName": "Бомжи Кровожадного Мира",
+    "oldLevel": 9,
+    "newLevel": 10
+  },
+  {
+    "id": "c1183558-f668-4502-837a-c11590b371f9",
+    "syncId": "2026-12-14T19:09:00.092Z",
+    "createdAt": "2026-12-14T19:09:00.092Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "10023",
+    "characterName": "FaLLeN",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=10023",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/4/shadow2.gif",
+        "name": "Мастер леса теней",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/4/shadow2.gif",
+        "category": "underground"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
     "id": "ae096133-ad94-48e5-98dc-85f4ec66aa52",
     "syncId": "2026-12-13T17:34:22.780Z",
     "createdAt": "2026-12-13T17:34:22.780Z",

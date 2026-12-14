@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-13T17:34:22.780Z",
+  "createdAt": "2026-12-14T19:09:00.092Z",
   "players": [
     {
       "cuid": "7939",
@@ -7636,7 +7636,7 @@
     {
       "cuid": "1439",
       "nick": "агапит",
-      "level": 9,
+      "level": 10,
       "reincarnationLevel": 8,
       "clanId": "206",
       "clanName": "Бомжи Кровожадного Мира",
@@ -18601,6 +18601,12 @@
           "name": "Букварь (2021)",
           "imageUrl": "https://dm-game.com/layout/all/subject/achievement/3/bukvar2021.png",
           "category": "research"
+        },
+        {
+          "id": "/layout/all/subject/achievement/4/shadow2.gif",
+          "name": "Мастер леса теней",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/4/shadow2.gif",
+          "category": "underground"
         },
         {
           "id": "/layout/all/subject/achievement/2/repairer.gif",
@@ -38060,42 +38066,44 @@
     {
       "owner": "Мишаня",
       "itemIds": [
-        "596495",
+        "470342",
         "277168",
         "489521",
-        "596525",
-        "599588",
-        "596533",
-        "347074",
-        "596508",
-        "599586",
-        "596521",
-        "527696",
-        "277170",
-        "288099",
-        "344729",
-        "596540",
+        "470339",
+        "558899",
+        "558897",
+        "470340",
+        "473594",
+        "558898",
+        "385392",
+        "470341",
+        "470343",
+        "470345",
+        "504692",
+        "507265",
+        "518622",
         "470347",
-        "596491"
+        "558900"
       ],
       "itemNames": [
         "Аmulet of Osiris",
         "Верность",
         "Верность",
-        "Armor of Tutankhamun",
-        "Axe of Anubis",
-        "Belt of Khor",
+        "Armor of Tutankhamun(+4 брони)",
+        "Axe of Anubis(Мд)(+15)",
+        "Belt of Khor(Мд)",
         "Boots of Cheops(+6 силы)",
         "Bracelets of Ankhesenamon",
-        "Crossbow of Ra",
-        "Gloves of Amon",
+        "Crossbow of Ra(Мд)(+15)",
+        "Gloves of Amon(Мд)(+6 силы)",
         "Nemes of Ramses(+4 брони)",
         "Ring of Akhenaten",
         "Ring of Akhenaten",
         "Ring of Akhenaten",
-        "Robe of Gore",
+        "Ring of Akhenaten",
+        "Robe of Gore(Мд)(+15)",
         "Shield of Cleopatra(+75 жизни)",
-        "Staff of Set"
+        "Staff of Set(Мд)(+15)"
       ]
     },
     {
