@@ -1,5 +1,19 @@
 [
   {
+    "id": "27fced15-000b-41c1-be35-2359492b361a",
+    "syncId": "2026-12-15T23:05:07.388Z",
+    "createdAt": "2026-12-15T23:05:07.388Z",
+    "scope": "clans",
+    "type": "player_level_up",
+    "characterId": "29426",
+    "characterName": "Astra",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=29426",
+    "clanId": "",
+    "clanName": "",
+    "oldLevel": 5,
+    "newLevel": 6
+  },
+  {
     "id": "ba385a43-22d4-4ff9-8307-65c7d55a6215",
     "syncId": "2026-12-14T19:09:00.092Z",
     "createdAt": "2026-12-14T19:09:00.092Z",
