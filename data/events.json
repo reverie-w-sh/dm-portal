@@ -1,5 +1,25 @@
 [
   {
+    "id": "892782b1-75df-4bed-81ce-c608d9d0aeb0",
+    "syncId": "2026-12-16T14:20:49.195Z",
+    "createdAt": "2026-12-16T14:20:49.195Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "17756",
+    "characterName": "Milady",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=17756",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/2/collector.gif",
+        "name": "Мастер собиратель",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/collector.gif",
+        "category": "profession"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
     "id": "27fced15-000b-41c1-be35-2359492b361a",
     "syncId": "2026-12-15T23:05:07.388Z",
     "createdAt": "2026-12-15T23:05:07.388Z",

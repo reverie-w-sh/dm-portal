@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-15T23:05:07.388Z",
+  "createdAt": "2026-12-16T14:20:49.195Z",
   "players": [
     {
       "cuid": "7939",
@@ -19901,6 +19901,12 @@
       "marriagePartner": "fisherman",
       "marriageSince": "13.03.2024",
       "achievements": [
+        {
+          "id": "/layout/all/subject/achievement/2/collector.gif",
+          "name": "Мастер собиратель",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/collector.gif",
+          "category": "profession"
+        },
         {
           "id": "/layout/all/subject/achievement/3/getter.gif",
           "name": "Добытчик",
@@ -39812,8 +39818,10 @@
         "584194",
         "132276",
         "126899",
+        "321613",
         "584195",
         "584196",
+        "585972",
         "41182",
         "573007",
         "132288"
@@ -39827,6 +39835,8 @@
         "Омут Любви",
         "От Ненависти до Любви(+20 жизни)",
         "Перчатки Любви(Мд)(+6 силы)",
+        "Подарок любимого мужа",
+        "Подарок любимого мужа",
         "Подарок любимого мужа",
         "Подарок любимого мужа",
         "Пояс Любви(Мд)",
