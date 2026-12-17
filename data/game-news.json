@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:46:27.117Z",
+  "updatedAt": "2026-12-17T19:55:41.800Z",
   "sourceUrl": "https://dm-game.com/guide/news.php?rid=48&index=1",
   "archiveComplete": true,
   "archivePages": 19,
@@ -24,10 +24,18 @@
       "createdAt": "2026-12-15T12:00:00.000Z",
       "body": "«Фестиваль рыбака» открыт и продлится до 17.12.2026 19:00. Подробности и участие — на странице фестиваля в таверне.",
       "sourceUrl": "https://dm-game.com/guide/news.php?tid=5830",
-      "commentCount": 0,
+      "commentCount": 1,
       "category": "festival",
       "festivalType": "fisher",
-      "comments": []
+      "comments": [
+        {
+          "author": "Takezo[12]",
+          "date": "2026-12-17 19:09:10",
+          "body": "19:00 [Система]: Zorro , Ведьмак , sinful , Гарпий , Allania , Мишаня , Tequila , 911 , Takezo , Крикс получили Медаль рыбака. ТОП 1 - 10",
+          "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=7224",
+          "isSystemResult": true
+        }
+      ]
     },
     {
       "id": "dm-news-5829",
