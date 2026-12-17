@@ -580,13 +580,13 @@
 5. Таракашка[11] — cuid=1960 — https://dm-game.com/index.php?file=infouser&cuid=1960
 6. ФКСПАРТАK[11] — cuid=1959 — https://dm-game.com/index.php?file=infouser&cuid=1959
 7. Амазоночка[10] — cuid=2143 — https://dm-game.com/index.php?file=infouser&cuid=2143
-8. Ведьмак[10] — cuid=2063 — https://dm-game.com/index.php?file=infouser&cuid=2063
-9. масенький[10] — cuid=10029 — https://dm-game.com/index.php?file=infouser&cuid=10029
-10. KiraYan[9] — cuid=2107 — https://dm-game.com/index.php?file=infouser&cuid=2107
-11. Underdog[9] — cuid=15301 — https://dm-game.com/index.php?file=infouser&cuid=15301
-12. Альф[9] — cuid=19568 — https://dm-game.com/index.php?file=infouser&cuid=19568
-13. аномалька[9] — cuid=8056 — https://dm-game.com/index.php?file=infouser&cuid=8056
-14. Безликий[9] — cuid=1915 — https://dm-game.com/index.php?file=infouser&cuid=1915
+8. Безликий[10] — cuid=1915 — https://dm-game.com/index.php?file=infouser&cuid=1915
+9. Ведьмак[10] — cuid=2063 — https://dm-game.com/index.php?file=infouser&cuid=2063
+10. масенький[10] — cuid=10029 — https://dm-game.com/index.php?file=infouser&cuid=10029
+11. KiraYan[9] — cuid=2107 — https://dm-game.com/index.php?file=infouser&cuid=2107
+12. Underdog[9] — cuid=15301 — https://dm-game.com/index.php?file=infouser&cuid=15301
+13. Альф[9] — cuid=19568 — https://dm-game.com/index.php?file=infouser&cuid=19568
+14. аномалька[9] — cuid=8056 — https://dm-game.com/index.php?file=infouser&cuid=8056
 15. Бродяга[9] — cuid=12161 — https://dm-game.com/index.php?file=infouser&cuid=12161
 16. Дон Алессандро[9] — cuid=3642 — https://dm-game.com/index.php?file=infouser&cuid=3642
 17. Дормидонт[9] — cuid=1080 — https://dm-game.com/index.php?file=infouser&cuid=1080
