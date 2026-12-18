@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-17T19:55:42.197Z",
+  "createdAt": "2026-12-18T09:33:53.755Z",
   "players": [
     {
       "cuid": "7939",
@@ -36952,7 +36952,14 @@
       "marriageKnown": true,
       "marriagePartner": "",
       "marriageSince": "",
-      "achievements": []
+      "achievements": [
+        {
+          "id": "/layout/all/subject/achievement/2/collector.gif",
+          "name": "Мастер собиратель",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/collector.gif",
+          "category": "profession"
+        }
+      ]
     },
     {
       "cuid": "32462",
@@ -36963,6 +36970,20 @@
       "clanName": "",
       "position": "",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32462",
+      "marriageKnown": true,
+      "marriagePartner": "",
+      "marriageSince": "",
+      "achievements": []
+    },
+    {
+      "cuid": "32515",
+      "nick": "Aquarius",
+      "level": 4,
+      "reincarnationLevel": null,
+      "clanId": "",
+      "clanName": "",
+      "position": "",
+      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32515",
       "marriageKnown": true,
       "marriagePartner": "",
       "marriageSince": "",
@@ -40914,7 +40935,7 @@
         "Ремень Zorro(Мд)",
         "Рубаха Zorro(+4 брони)",
         "Сапоги Zorro(Зч)(+6 силы)",
-        "Шляпа Zorro(+4 брони)"
+        "Шляпа Zorro(Зч)(+4 брони)"
       ]
     }
   ],

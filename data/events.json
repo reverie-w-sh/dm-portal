@@ -1,5 +1,25 @@
 [
   {
+    "id": "58017cc7-9330-412b-a57d-e5823db8d324",
+    "syncId": "2026-12-18T09:33:53.755Z",
+    "createdAt": "2026-12-18T09:33:53.755Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "32260",
+    "characterName": "Сексипопа",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32260",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/2/collector.gif",
+        "name": "Мастер собиратель",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/collector.gif",
+        "category": "profession"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
     "id": "af4d6514-f7f6-4218-9626-ef6bac3e170b",
     "syncId": "2026-12-17T09:46:27.547Z",
     "createdAt": "2026-12-17T09:46:27.547Z",
