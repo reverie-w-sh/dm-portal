@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-19T09:13:43.936Z",
+  "createdAt": "2026-12-19T19:13:56.455Z",
   "players": [
     {
       "cuid": "7939",
@@ -1863,9 +1863,9 @@
       "nick": "Я человек",
       "level": 14,
       "reincarnationLevel": 12,
-      "clanId": "244",
-      "clanName": "Devils of Death",
-      "position": "хозяин Индиго",
+      "clanId": "",
+      "clanName": "",
+      "position": "",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=1927",
       "marriageKnown": true,
       "marriagePartner": "",
@@ -18642,6 +18642,12 @@
           "id": "/layout/all/subject/achievement/2/zaklinatel.gif",
           "name": "Мастер алхимик",
           "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/zaklinatel.gif",
+          "category": "profession"
+        },
+        {
+          "id": "/layout/all/subject/achievement/2/vedun.gif",
+          "name": "Мастер ведун",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/vedun.gif",
           "category": "profession"
         },
         {
@@ -36978,7 +36984,7 @@
     {
       "cuid": "32515",
       "nick": "Aquarius",
-      "level": 4,
+      "level": 5,
       "reincarnationLevel": null,
       "clanId": "",
       "clanName": "",
@@ -39179,12 +39185,14 @@
         "234435",
         "444220",
         "444174",
+        "594351",
         "448297",
         "444176",
         "444177",
         "206448",
         "354420",
         "454631",
+        "599349",
         "334709",
         "95676",
         "446348",
@@ -39225,12 +39233,14 @@
         "Кто наденет - тот эльфийка(Мд)(+15)",
         "Кусьзазад(+50 жизни)",
         "Не верь глазам своим(Зч)(+3 брони)",
+        "Печать Вампира(Зч)",
         "Подарок пьяного леприкона(Зч)",
         "Подарунок",
         "Подарунок",
         "Подружка Безопасности(Мд)(+15)",
         "Полуночный подкат(Мд)(+15)",
         "Полуночный подкат(Мд)(+15)",
+        "Прибор Ночного Видения(Зч)(+20 жизни)",
         "Размер имеет значение(+18)(Мд)(+15)",
         "Размер имеет значение(Мд)",
         "Ручное счастье(Мд)",

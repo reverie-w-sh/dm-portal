@@ -1,5 +1,51 @@
 [
   {
+    "id": "b104ab12-32f7-477a-8d78-f20b569702f8",
+    "syncId": "2026-12-19T19:13:56.455Z",
+    "createdAt": "2026-12-19T19:13:56.455Z",
+    "scope": "clans",
+    "type": "player_left_clan",
+    "characterId": "1927",
+    "characterName": "Я человек",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=1927",
+    "clanId": "244",
+    "clanName": "Devils of Death"
+  },
+  {
+    "id": "33cfd4dd-7bbe-43b6-90e6-2253fb79ebf8",
+    "syncId": "2026-12-19T19:13:56.455Z",
+    "createdAt": "2026-12-19T19:13:56.455Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "10023",
+    "characterName": "FaLLeN",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=10023",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/2/vedun.gif",
+        "name": "Мастер ведун",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/vedun.gif",
+        "category": "profession"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
+    "id": "def0e733-1409-47f4-81d4-d59f4f092f27",
+    "syncId": "2026-12-19T19:13:56.455Z",
+    "createdAt": "2026-12-19T19:13:56.455Z",
+    "scope": "clans",
+    "type": "player_level_up",
+    "characterId": "32515",
+    "characterName": "Aquarius",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32515",
+    "clanId": "",
+    "clanName": "",
+    "oldLevel": 4,
+    "newLevel": 5
+  },
+  {
     "id": "58017cc7-9330-412b-a57d-e5823db8d324",
     "syncId": "2026-12-18T09:33:53.755Z",
     "createdAt": "2026-12-18T09:33:53.755Z",
