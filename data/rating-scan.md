@@ -6,10 +6,10 @@
 4. bossmaze14[14] — cuid=10700 — https://dm-game.com/index.php?file=infouser&cuid=10700
 5. Пылающий феникс[14] — cuid=7361 — https://dm-game.com/index.php?file=infouser&cuid=7361
 6. bossmaze13[13] — cuid=10699 — https://dm-game.com/index.php?file=infouser&cuid=10699
-7. Викки[12] — cuid=1931 — https://dm-game.com/index.php?file=infouser&cuid=1931
-8. Партизан[12] — cuid=2768 — https://dm-game.com/index.php?file=infouser&cuid=2768
-9. Храброе сердце[12] — cuid=9554 — https://dm-game.com/index.php?file=infouser&cuid=9554
-10. Я человек[12] — cuid=1927 — https://dm-game.com/index.php?file=infouser&cuid=1927
+7. Spartac[12] — cuid=1927 — https://dm-game.com/index.php?file=infouser&cuid=1927
+8. Викки[12] — cuid=1931 — https://dm-game.com/index.php?file=infouser&cuid=1931
+9. Партизан[12] — cuid=2768 — https://dm-game.com/index.php?file=infouser&cuid=2768
+10. Храброе сердце[12] — cuid=9554 — https://dm-game.com/index.php?file=infouser&cuid=9554
 11. Ice[11] — cuid=1001 — https://dm-game.com/index.php?file=infouser&cuid=1001
 12. Pretty[11] — cuid=2041 — https://dm-game.com/index.php?file=infouser&cuid=2041
 13. Свободный монстр_11[11] — cuid=9016 — https://dm-game.com/index.php?file=infouser&cuid=9016

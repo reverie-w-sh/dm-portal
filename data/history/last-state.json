@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-19T19:13:56.455Z",
+  "createdAt": "2026-12-20T09:23:54.807Z",
   "players": [
     {
       "cuid": "7939",
@@ -1860,7 +1860,7 @@
     },
     {
       "cuid": "1927",
-      "nick": "Я человек",
+      "nick": "Spartac",
       "level": 14,
       "reincarnationLevel": 12,
       "clanId": "",
@@ -39112,23 +39112,6 @@
       ]
     },
     {
-      "owner": "Я человек",
-      "itemIds": [
-        "392010",
-        "392011",
-        "392464",
-        "402953",
-        "588431"
-      ],
-      "itemNames": [
-        "Нежный бриз",
-        "Нежный бриз",
-        "Нежный бриз",
-        "Оберег",
-        "Оплот Надежды"
-      ]
-    },
-    {
       "owner": "яверт",
       "itemIds": [
         "143193",
@@ -40619,6 +40602,23 @@
       ]
     },
     {
+      "owner": "Spartac",
+      "itemIds": [
+        "392010",
+        "392011",
+        "392464",
+        "402953",
+        "588431"
+      ],
+      "itemNames": [
+        "Нежный бриз",
+        "Нежный бриз",
+        "Нежный бриз",
+        "Оберег",
+        "Оплот Надежды"
+      ]
+    },
+    {
       "owner": "SubZero",
       "itemIds": [
         "317784",
@@ -41712,24 +41712,6 @@
       ]
     },
     {
-      "cuid": "1927",
-      "nick": "Я человек",
-      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=1927",
-      "personalSmilesCount": 10,
-      "personalSmiles": [
-        "https://dm-game.com/layout/all/smiles/lady.gif",
-        "https://dm-game.com/layout/all/smiles/good_kissa.gif",
-        "https://dm-game.com/layout/all/smiles/prv_milli.gif",
-        "https://dm-game.com/layout/all/smiles/prv_milli3.gif",
-        "https://dm-game.com/layout/all/smiles/love-love.gif",
-        "https://dm-game.com/layout/all/smiles/prv_angel_lala.gif",
-        "https://dm-game.com/layout/all/smiles/prv_angel_lala2.gif",
-        "https://dm-game.com/layout/all/smiles/prv_milli5.gif",
-        "https://dm-game.com/layout/all/smiles/prv_milli6.gif",
-        "https://dm-game.com/layout/all/smiles/prv_milli7.gif"
-      ]
-    },
-    {
       "cuid": "1389",
       "nick": "MoNiKa",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=1389",
@@ -41745,6 +41727,24 @@
         "https://dm-game.com/layout/all/smiles/prv_murf6.gif",
         "https://dm-game.com/layout/all/smiles/prv_murf7.gif",
         "https://dm-game.com/layout/all/smiles/prv_murf8.gif"
+      ]
+    },
+    {
+      "cuid": "1927",
+      "nick": "Spartac",
+      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=1927",
+      "personalSmilesCount": 10,
+      "personalSmiles": [
+        "https://dm-game.com/layout/all/smiles/lady.gif",
+        "https://dm-game.com/layout/all/smiles/good_kissa.gif",
+        "https://dm-game.com/layout/all/smiles/prv_milli.gif",
+        "https://dm-game.com/layout/all/smiles/prv_milli3.gif",
+        "https://dm-game.com/layout/all/smiles/love-love.gif",
+        "https://dm-game.com/layout/all/smiles/prv_angel_lala.gif",
+        "https://dm-game.com/layout/all/smiles/prv_angel_lala2.gif",
+        "https://dm-game.com/layout/all/smiles/prv_milli5.gif",
+        "https://dm-game.com/layout/all/smiles/prv_milli6.gif",
+        "https://dm-game.com/layout/all/smiles/prv_milli7.gif"
       ]
     },
     {
