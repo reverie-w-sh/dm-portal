@@ -1,5 +1,37 @@
 [
   {
+    "id": "3801270b-270d-47db-b510-a69d81bf0d2f",
+    "syncId": "2026-12-21T22:39:44.898Z",
+    "createdAt": "2026-12-21T22:39:44.898Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "32414",
+    "characterName": "REGA",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32414",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/2/collector.gif",
+        "name": "Мастер собиратель",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/collector.gif",
+        "category": "profession"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
+    "id": "f4af51ad-6479-4647-9496-fdf56557c264",
+    "syncId": "2026-12-21T22:39:44.898Z",
+    "createdAt": "2026-12-21T22:39:44.898Z",
+    "scope": "clans",
+    "type": "player_joined_clan",
+    "characterId": "32515",
+    "characterName": "Aquarius",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32515",
+    "clanId": "244",
+    "clanName": "Devils of Death"
+  },
+  {
     "id": "eec02469-6641-4949-b554-38f166d25716",
     "syncId": "2026-12-21T10:32:51.489Z",
     "createdAt": "2026-12-21T10:32:51.489Z",

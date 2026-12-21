@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-21T10:32:51.489Z",
+  "createdAt": "2026-12-21T22:39:44.898Z",
   "players": [
     {
       "cuid": "7939",
@@ -36944,7 +36944,14 @@
       "marriageKnown": true,
       "marriagePartner": "",
       "marriageSince": "",
-      "achievements": []
+      "achievements": [
+        {
+          "id": "/layout/all/subject/achievement/2/collector.gif",
+          "name": "Мастер собиратель",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/collector.gif",
+          "category": "profession"
+        }
+      ]
     },
     {
       "cuid": "32260",
@@ -36986,9 +36993,9 @@
       "nick": "Aquarius",
       "level": 6,
       "reincarnationLevel": null,
-      "clanId": "",
-      "clanName": "",
-      "position": "",
+      "clanId": "244",
+      "clanName": "Devils of Death",
+      "position": "Член сообщества",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32515",
       "marriageKnown": true,
       "marriagePartner": "",
