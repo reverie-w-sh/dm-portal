@@ -1,5 +1,43 @@
 [
   {
+    "id": "5400cf03-3114-4900-9c2e-80e4290ceb28",
+    "syncId": "2026-12-23T09:58:59.407Z",
+    "createdAt": "2026-12-23T09:58:59.407Z",
+    "scope": "clans",
+    "type": "player_joined_clan",
+    "characterId": "2768",
+    "characterName": "Партизан",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=2768",
+    "clanId": "206",
+    "clanName": "Бомжи Кровожадного Мира"
+  },
+  {
+    "id": "75aa902e-65c0-4e0b-9fe1-bc018d2f25fe",
+    "syncId": "2026-12-23T09:58:59.407Z",
+    "createdAt": "2026-12-23T09:58:59.407Z",
+    "scope": "clans",
+    "type": "player_joined_clan",
+    "characterId": "28407",
+    "characterName": "БЛИК",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=28407",
+    "clanId": "206",
+    "clanName": "Бомжи Кровожадного Мира"
+  },
+  {
+    "id": "17af4f7b-e5b6-4366-8c82-4019458ef641",
+    "syncId": "2026-12-23T09:58:59.407Z",
+    "createdAt": "2026-12-23T09:58:59.407Z",
+    "scope": "clans",
+    "type": "player_position_changed",
+    "characterId": "32515",
+    "characterName": "Aquarius",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32515",
+    "clanId": "244",
+    "clanName": "Devils of Death",
+    "oldPosition": "Член сообщества",
+    "newPosition": "Міністр незрозумілих справ"
+  },
+  {
     "id": "7359f7ad-ebb4-49a9-b3a7-44503af37713",
     "syncId": "2026-12-22T20:59:36.898Z",
     "createdAt": "2026-12-22T20:59:36.898Z",
