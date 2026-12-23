@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-23T09:58:59.407Z",
+  "createdAt": "2026-12-23T20:43:24.184Z",
   "players": [
     {
       "cuid": "7939",
@@ -1872,9 +1872,9 @@
       "marriageSince": "",
       "achievements": [
         {
-          "id": "/layout/all/subject/achievement/1/voin.gif",
-          "name": "Отважный воин",
-          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/1/voin.gif",
+          "id": "/layout/all/subject/achievement/1/dragon.gif",
+          "name": "Убийца",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/1/dragon.gif",
           "category": "battle"
         },
         {
@@ -1888,6 +1888,12 @@
           "name": "Мастер лабиринта 1-го уровня",
           "imageUrl": "https://dm-game.com/layout/all/subject/achievement/4/labirint_l1.gif",
           "category": "underground"
+        },
+        {
+          "id": "/layout/all/subject/achievement/1/voin.gif",
+          "name": "Отважный воин",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/1/voin.gif",
+          "category": "battle"
         },
         {
           "id": "/layout/all/subject/achievement/2/hunter.gif",
@@ -36450,8 +36456,8 @@
       "nick": "Princess",
       "level": 9,
       "reincarnationLevel": 8,
-      "clanId": "244",
-      "clanName": "Devils of Death",
+      "clanId": "",
+      "clanName": "",
       "position": "",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=11177",
       "marriageKnown": true,
@@ -36997,6 +37003,20 @@
       "clanName": "Devils of Death",
       "position": "Міністр незрозумілих справ",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32515",
+      "marriageKnown": true,
+      "marriagePartner": "",
+      "marriageSince": "",
+      "achievements": []
+    },
+    {
+      "cuid": "32517",
+      "nick": "Майкл",
+      "level": 4,
+      "reincarnationLevel": null,
+      "clanId": "",
+      "clanName": "",
+      "position": "",
+      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32517",
       "marriageKnown": true,
       "marriagePartner": "",
       "marriageSince": "",
@@ -40615,11 +40635,9 @@
         "392004",
         "374783",
         "385116",
-        "358348",
         "392010",
         "392011",
         "392464",
-        "402953",
         "588431",
         "376253",
         "376772",
@@ -40635,8 +40653,6 @@
         "Нежный бриз",
         "Нежный бриз",
         "Нежный бриз",
-        "Нежный бриз",
-        "Оберег",
         "Оплот Надежды",
         "Полет фантазии(Мд)(+12)",
         "Причал надежды(Мд)",

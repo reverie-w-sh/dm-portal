@@ -1,5 +1,37 @@
 [
   {
+    "id": "80341475-7c34-49f2-9016-e725c8c9aef2",
+    "syncId": "2026-12-23T20:43:24.184Z",
+    "createdAt": "2026-12-23T20:43:24.184Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "1927",
+    "characterName": "Spartac",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=1927",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/1/dragon.gif",
+        "name": "Убийца",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/1/dragon.gif",
+        "category": "battle"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
+    "id": "7be3d16d-7e88-4f80-80b0-caf8826fa8b8",
+    "syncId": "2026-12-23T20:43:24.184Z",
+    "createdAt": "2026-12-23T20:43:24.184Z",
+    "scope": "clans",
+    "type": "player_left_clan",
+    "characterId": "11177",
+    "characterName": "Princess",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=11177",
+    "clanId": "244",
+    "clanName": "Devils of Death"
+  },
+  {
     "id": "5400cf03-3114-4900-9c2e-80e4290ceb28",
     "syncId": "2026-12-23T09:58:59.407Z",
     "createdAt": "2026-12-23T09:58:59.407Z",
