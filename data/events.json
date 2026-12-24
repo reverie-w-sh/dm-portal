@@ -1,5 +1,31 @@
 [
   {
+    "id": "c8f2da92-5107-486d-a345-6ea8273cbd05",
+    "syncId": "2026-12-24T20:43:20.964Z",
+    "createdAt": "2026-12-24T20:43:20.964Z",
+    "scope": "clans",
+    "type": "player_joined_clan",
+    "characterId": "24576",
+    "characterName": "Худший из Лучших",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=24576",
+    "clanId": "244",
+    "clanName": "Devils of Death"
+  },
+  {
+    "id": "ebbdb84d-51b9-4f9a-b9c2-cb53a8005c2d",
+    "syncId": "2026-12-24T20:43:20.964Z",
+    "createdAt": "2026-12-24T20:43:20.964Z",
+    "scope": "clans",
+    "type": "player_level_up",
+    "characterId": "32260",
+    "characterName": "Сексипопа",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32260",
+    "clanId": "",
+    "clanName": "",
+    "oldLevel": 4,
+    "newLevel": 5
+  },
+  {
     "id": "80341475-7c34-49f2-9016-e725c8c9aef2",
     "syncId": "2026-12-23T20:43:24.184Z",
     "createdAt": "2026-12-23T20:43:24.184Z",
