@@ -1,5 +1,29 @@
 [
   {
+    "id": "01a8f7dd-0c9a-4c1d-ab2a-3eec95bc4eb3",
+    "syncId": "2026-12-25T20:40:32.388Z",
+    "createdAt": "2026-12-25T20:40:32.388Z",
+    "scope": "clans",
+    "type": "player_joined_clan",
+    "characterId": "25085",
+    "characterName": "dirty free",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=25085",
+    "clanId": "250",
+    "clanName": "Devils of Death"
+  },
+  {
+    "id": "ce8d799f-155e-4553-9196-75e64d31c2f1",
+    "syncId": "2026-12-25T20:40:32.388Z",
+    "createdAt": "2026-12-25T20:40:32.388Z",
+    "scope": "clans",
+    "type": "player_left_clan",
+    "characterId": "3462",
+    "characterName": "оля",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=3462",
+    "clanId": "206",
+    "clanName": "Бомжи Кровожадного Мира"
+  },
+  {
     "id": "2e4b25ea-705d-4f55-98d8-a931251df3a8",
     "syncId": "2026-12-25T10:21:57.573Z",
     "createdAt": "2026-12-25T10:21:57.573Z",
