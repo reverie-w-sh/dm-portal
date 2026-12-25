@@ -1,5 +1,25 @@
 [
   {
+    "id": "2e4b25ea-705d-4f55-98d8-a931251df3a8",
+    "syncId": "2026-12-25T10:21:57.573Z",
+    "createdAt": "2026-12-25T10:21:57.573Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "28595",
+    "characterName": "египтянин",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=28595",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/2/collector.gif",
+        "name": "Мастер собиратель",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/collector.gif",
+        "category": "profession"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
     "id": "c8f2da92-5107-486d-a345-6ea8273cbd05",
     "syncId": "2026-12-24T20:43:20.964Z",
     "createdAt": "2026-12-24T20:43:20.964Z",
