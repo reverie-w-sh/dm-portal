@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-25T20:40:32.388Z",
+  "createdAt": "2026-12-26T09:53:05.136Z",
   "players": [
     {
       "cuid": "7939",
@@ -36681,6 +36681,12 @@
           "category": "profession"
         },
         {
+          "id": "/layout/all/subject/achievement/2/begun.gif",
+          "name": "Мастер бегун",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/begun.gif",
+          "category": "profession"
+        },
+        {
           "id": "/layout/all/subject/achievement/3/getter.gif",
           "name": "Добытчик",
           "imageUrl": "https://dm-game.com/layout/all/subject/achievement/3/getter.gif",
@@ -37023,6 +37029,20 @@
       "clanName": "",
       "position": "",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32517",
+      "marriageKnown": true,
+      "marriagePartner": "",
+      "marriageSince": "",
+      "achievements": []
+    },
+    {
+      "cuid": "32829",
+      "nick": "ManS0n",
+      "level": 4,
+      "reincarnationLevel": null,
+      "clanId": "",
+      "clanName": "",
+      "position": "",
+      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32829",
       "marriageKnown": true,
       "marriagePartner": "",
       "marriageSince": "",

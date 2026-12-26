@@ -1,5 +1,25 @@
 [
   {
+    "id": "6c3620fc-e9ab-4a61-8fea-7a81f5a91362",
+    "syncId": "2026-12-26T09:53:05.136Z",
+    "createdAt": "2026-12-26T09:53:05.136Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "8203",
+    "characterName": "Dark_Hunter",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=8203",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/2/begun.gif",
+        "name": "Мастер бегун",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/begun.gif",
+        "category": "profession"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
     "id": "01a8f7dd-0c9a-4c1d-ab2a-3eec95bc4eb3",
     "syncId": "2026-12-25T20:40:32.388Z",
     "createdAt": "2026-12-25T20:40:32.388Z",
