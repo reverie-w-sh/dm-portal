@@ -1,5 +1,73 @@
 [
   {
+    "id": "ee906e50-8819-4500-8f98-6a077fe1ba0c",
+    "syncId": "2026-12-27T19:45:52.037Z",
+    "createdAt": "2026-12-27T19:45:52.037Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "3925",
+    "characterName": "sinful",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=3925",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/4/shadow2.gif",
+        "name": "Мастер леса теней",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/4/shadow2.gif",
+        "category": "underground"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
+    "id": "69d871c4-385d-4e0c-9b22-9b68356f95bc",
+    "syncId": "2026-12-27T19:45:52.037Z",
+    "createdAt": "2026-12-27T19:45:52.037Z",
+    "scope": "player",
+    "type": "player_achievement_added",
+    "characterId": "15069",
+    "characterName": "Gudini",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=15069",
+    "amount": 1,
+    "addedAchievements": [
+      {
+        "id": "/layout/all/subject/achievement/4/shadow2.gif",
+        "name": "Мастер леса теней",
+        "imageUrl": "https://dm-game.com/layout/all/subject/achievement/4/shadow2.gif",
+        "category": "underground"
+      }
+    ],
+    "isInitialImport": false
+  },
+  {
+    "id": "29c5fd41-75ce-430f-889d-5e97b29346c4",
+    "syncId": "2026-12-27T19:45:52.037Z",
+    "createdAt": "2026-12-27T19:45:52.037Z",
+    "scope": "clans",
+    "type": "player_reincarnation_level_up",
+    "characterId": "11837",
+    "characterName": "failed",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=11837",
+    "clanId": "243",
+    "clanName": "Guardians",
+    "oldLevel": 8,
+    "newLevel": 9
+  },
+  {
+    "id": "652118cf-6f7b-444c-b8e9-29965fa18284",
+    "syncId": "2026-12-27T19:45:52.037Z",
+    "createdAt": "2026-12-27T19:45:52.037Z",
+    "scope": "clans",
+    "type": "player_level_up",
+    "characterId": "28595",
+    "characterName": "египтянин",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=28595",
+    "clanId": "212",
+    "clanName": "Лесные Оборотни",
+    "oldLevel": 7,
+    "newLevel": 8
+  },
+  {
     "id": "b73e66d2-3f51-4cb1-8a02-4ea5ceac9e23",
     "syncId": "2026-12-27T10:11:37.290Z",
     "createdAt": "2026-12-27T10:11:37.290Z",

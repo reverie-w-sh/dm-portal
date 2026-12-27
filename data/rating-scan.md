@@ -631,8 +631,8 @@
 1. Serg[11] — cuid=1985 — https://dm-game.com/index.php?file=infouser&cuid=1985
 2. kamazik[9] — cuid=1980 — https://dm-game.com/index.php?file=infouser&cuid=1980
 3. ShpilKiev[8] — cuid=1966 — https://dm-game.com/index.php?file=infouser&cuid=1966
-4. Zubr[7] — cuid=28354 — https://dm-game.com/index.php?file=infouser&cuid=28354
-5. египтянин[7] — cuid=28595 — https://dm-game.com/index.php?file=infouser&cuid=28595
+4. египтянин[8] — cuid=28595 — https://dm-game.com/index.php?file=infouser&cuid=28595
+5. Zubr[7] — cuid=28354 — https://dm-game.com/index.php?file=infouser&cuid=28354
 
 ## Ozune — CLAN 213 — знайдено 24
 
@@ -782,9 +782,9 @@
 
 1. Gudini[10] — cuid=15069 — https://dm-game.com/index.php?file=infouser&cuid=15069
 2. Nimona[10] — cuid=15457 — https://dm-game.com/index.php?file=infouser&cuid=15457
-3. LOG_DOG[9] — cuid=17040 — https://dm-game.com/index.php?file=infouser&cuid=17040
-4. Dark_Queen[8] — cuid=5986 — https://dm-game.com/index.php?file=infouser&cuid=5986
-5. failed[8] — cuid=11837 — https://dm-game.com/index.php?file=infouser&cuid=11837
+3. failed[9] — cuid=11837 — https://dm-game.com/index.php?file=infouser&cuid=11837
+4. LOG_DOG[9] — cuid=17040 — https://dm-game.com/index.php?file=infouser&cuid=17040
+5. Dark_Queen[8] — cuid=5986 — https://dm-game.com/index.php?file=infouser&cuid=5986
 6. guard_95[8] — cuid=16672 — https://dm-game.com/index.php?file=infouser&cuid=16672
 7. MadDad[8] — cuid=22695 — https://dm-game.com/index.php?file=infouser&cuid=22695
 8. swordsman[8] — cuid=2146 — https://dm-game.com/index.php?file=infouser&cuid=2146
