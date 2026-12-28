@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:45:27.912Z",
+  "updatedAt": "2026-12-28T11:19:01.474Z",
   "items": [
     {
       "id": "440544",
@@ -604,27 +604,6 @@
       "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=534140"
     },
     {
-      "id": "532191",
-      "name": "Наручи Артура",
-      "owner": "Артур",
-      "imageUrl": "https://dm-game.com//layout//all//subject//self/artur/12-7939-00.png",
-      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=532191"
-    },
-    {
-      "id": "364949",
-      "name": "Наручи Артура(Мд)",
-      "owner": "Артур",
-      "imageUrl": "https://dm-game.com//layout//all//subject//self/artur/12-7939-00.png",
-      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=364949"
-    },
-    {
-      "id": "354697",
-      "name": "Обручальное кольцо",
-      "owner": "Артур",
-      "imageUrl": "https://dm-game.com//layout//all//subject//self/artur/16-7939-00.gif",
-      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=354697"
-    },
-    {
       "id": "530428",
       "name": "Обручальное кольцо",
       "owner": "Артур",
@@ -667,20 +646,6 @@
       "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=377464"
     },
     {
-      "id": "491745",
-      "name": "Плащ Артура(Мд)(+13)",
-      "owner": "Артур",
-      "imageUrl": "https://dm-game.com//layout//all//subject//self/artur/20-7939-00.png",
-      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=491745"
-    },
-    {
-      "id": "352145",
-      "name": "Плащ Артура(Мд)(+15)",
-      "owner": "Артур",
-      "imageUrl": "https://dm-game.com//layout//all//subject//self/artur/20-7939-00-15.gif",
-      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=352145"
-    },
-    {
       "id": "577986",
       "name": "Подарок от своих(Мд)(+12)",
       "owner": "Артур",
@@ -693,20 +658,6 @@
       "owner": "Артур",
       "imageUrl": "https://dm-game.com//layout//all//subject//self/artur/13-7939-00.gif",
       "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=374747"
-    },
-    {
-      "id": "381907",
-      "name": "Пояс Артура(Мд)",
-      "owner": "Артур",
-      "imageUrl": "https://dm-game.com//layout//all//subject//self/artur/13-7939-00.gif",
-      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=381907"
-    },
-    {
-      "id": "599479",
-      "name": "Пояс Артура(Мд)",
-      "owner": "Артур",
-      "imageUrl": "https://dm-game.com//layout//all//subject//self/artur/13-7939-00.png",
-      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=599479"
     },
     {
       "id": "534139",
@@ -10110,11 +10061,39 @@
       "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=376771"
     },
     {
+      "id": "392004",
+      "name": "Диадема",
+      "owner": "Spartac",
+      "imageUrl": "https://dm-game.com//layout//all//subject//self/milli/11-1927-00.gif",
+      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=392004"
+    },
+    {
       "id": "374783",
       "name": "Иллюзия Счастья(Мд)",
       "owner": "Spartac",
       "imageUrl": "https://dm-game.com//layout//all//subject//self/milli/12-1927-00.gif",
       "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=374783"
+    },
+    {
+      "id": "413449",
+      "name": "Ласковое прикосновение(Мд)",
+      "owner": "Spartac",
+      "imageUrl": "https://dm-game.com//layout//all//subject//self/milli/07-1927-00.gif",
+      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=413449"
+    },
+    {
+      "id": "358348",
+      "name": "Нежный бриз",
+      "owner": "Spartac",
+      "imageUrl": "https://dm-game.com//layout//all//subject//self/milli/16-1927-00.gif",
+      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=358348"
+    },
+    {
+      "id": "2181450",
+      "name": "Оберег",
+      "owner": "Spartac",
+      "imageUrl": "https://dm-game.com//layout//all//subject//self/milli/15-1927-00.gif",
+      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=2181450"
     },
     {
       "id": "376253",
@@ -10136,6 +10115,13 @@
       "owner": "Spartac",
       "imageUrl": "https://dm-game.com//layout//all//subject//self/milli/06-1927-00.gif",
       "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=392008"
+    },
+    {
+      "id": "2181449",
+      "name": "Эффект бабочки",
+      "owner": "Spartac",
+      "imageUrl": "https://dm-game.com//layout//all//subject//self/milli/10-1927-00.gif",
+      "itemUrl": "https://dm-game.com/index.php?file=library&page=personal_items&p_itemID=2181449"
     },
     {
       "id": "317784",
