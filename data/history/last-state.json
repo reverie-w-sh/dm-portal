@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-28T11:19:25.636Z",
+  "createdAt": "2026-12-29T00:19:15.516Z",
   "players": [
     {
       "cuid": "7939",
@@ -37055,7 +37055,7 @@
     {
       "cuid": "32829",
       "nick": "ManS0n",
-      "level": 5,
+      "level": 6,
       "reincarnationLevel": null,
       "clanId": "",
       "clanName": "",
@@ -39427,16 +39427,74 @@
     {
       "owner": "Bukashka",
       "itemIds": [
+        "547421",
         "525724",
         "525725",
+        "368238",
+        "293983",
+        "337509",
+        "491456",
+        "510524",
         "505425",
-        "517159"
+        "227698",
+        "295902",
+        "204384",
+        "491043",
+        "510742",
+        "511459",
+        "509072",
+        "537893",
+        "507734",
+        "102123",
+        "487686",
+        "174463",
+        "340911",
+        "508588",
+        "268831",
+        "517159",
+        "547424",
+        "547427",
+        "507733",
+        "351998",
+        "508367",
+        "527777",
+        "510735",
+        "337513"
       ],
       "itemNames": [
+        "Бабочка для Жучка(Зч)",
         "Бабочки в животе(Мд)(+12)",
         "Бабочки в животе(Мд)(+12)",
+        "Босоножки сороконожки(Зч)(+6 силы)",
+        "Букетик в лапки(Мд)(+6 силы)",
+        "Генератор иллюзий(Зч)(+20 жизни)",
+        "Гербарий из черепков(Мд)(+6 силы)",
+        "Гримуар лесной ведьмы",
         "Жало(Мд)(+12)",
-        "Сердце Куахога"
+        "Коктейль вырви глаз(Мд)(+15)",
+        "Коктейль вырви глаз(Мд)(+15)",
+        "Кольцо Лесной ведьмы",
+        "Кольцо Лесной ведьмы",
+        "Кольцо Лесной ведьмы",
+        "Кольцо Лесной ведьмы",
+        "Лапка Возмездия(Мд)(+12)",
+        "Лапка Возмездия(Мд)(+15)",
+        "Не вампир в гробике(+75 жизни)",
+        "Осиная талия(Мд)(+15)",
+        "Очки Полумны Лавгут(Зч)",
+        "Под присмотром",
+        "Пояс космической пыльцы(Мд)",
+        "Пояс скорпиона(Мд)",
+        "Сердце Куахога",
+        "Сердце Куахога",
+        "Сердце Куахога",
+        "Сердце Куахога",
+        "Туфли Божьей коровки(Зч)(+6 силы)",
+        "Хитиновая вуаль Скарабея(Мд)(+15)",
+        "Шепот демонов моих(+4 брони)",
+        "Шлем Божьей коровки(Зч)",
+        "Щит Жучка(+75 жизни)",
+        "Эту сумку муж купил(+4 брони)"
       ]
     },
     {
@@ -40624,28 +40682,30 @@
     {
       "owner": "Spartac",
       "itemIds": [
-        "376771",
+        "2181640",
         "392004",
-        "374783",
-        "413449",
-        "358348",
-        "2181450",
+        "2181643",
+        "258219",
+        "2181641",
+        "2181649",
+        "2181650",
+        "2181647",
         "376253",
-        "376772",
-        "392008",
-        "2181449"
+        "2181644",
+        "2181642"
       ],
       "itemNames": [
         "Воздушная нежность(Мд)(+15)",
         "Диадема",
         "Иллюзия Счастья(Мд)",
-        "Ласковое прикосновение(Мд)",
+        "Нежный бриз",
+        "Нежный бриз",
+        "Нежный бриз",
         "Нежный бриз",
         "Оберег",
         "Полет фантазии(Мд)(+12)",
-        "Причал надежды(Мд)",
-        "Туфли нежности(+6 силы)",
-        "Эффект бабочки"
+        "Прикосновение нежности(Мд)(+15)",
+        "Причал надежды(Мд)"
       ]
     },
     {
@@ -41402,6 +41462,36 @@
       ]
     },
     {
+      "cuid": "22733",
+      "nick": "Bukashka",
+      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=22733",
+      "personalSmilesCount": 22,
+      "personalSmiles": [
+        "https://dm-game.com/layout/all/smiles/prv_bukashka1.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka2.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka3.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka4.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka5.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka6.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka7.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka8.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka9.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka11.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka12.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka13.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka14.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka15.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka16.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka17.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka18.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka19.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka20.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka21.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka22.gif",
+        "https://dm-game.com/layout/all/smiles/prv_bukashka23.gif"
+      ]
+    },
+    {
       "cuid": "4782",
       "nick": "filka",
       "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=4782",
@@ -41457,34 +41547,6 @@
         "https://dm-game.com/layout/all/smiles/prv_hom17.gif",
         "https://dm-game.com/layout/all/smiles/prv_hom18.gif",
         "https://dm-game.com/layout/all/smiles/prv_hom19.gif"
-      ]
-    },
-    {
-      "cuid": "22733",
-      "nick": "Bukashka",
-      "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=22733",
-      "personalSmilesCount": 20,
-      "personalSmiles": [
-        "https://dm-game.com/layout/all/smiles/prv_bukashka1.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka2.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka3.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka4.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka5.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka6.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka7.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka8.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka9.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka11.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka12.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka13.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka14.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka15.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka16.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka17.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka18.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka19.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka20.gif",
-        "https://dm-game.com/layout/all/smiles/prv_bukashka21.gif"
       ]
     },
     {

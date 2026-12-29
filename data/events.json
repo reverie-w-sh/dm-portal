@@ -1,5 +1,36 @@
 [
   {
+    "id": "42ec7491-6a7c-438d-8fa4-89f69e7a8c4b",
+    "syncId": "2026-12-29T00:19:15.516Z",
+    "createdAt": "2026-12-29T00:19:15.516Z",
+    "scope": "clans",
+    "type": "player_level_up",
+    "characterId": "32829",
+    "characterName": "ManS0n",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=32829",
+    "clanId": "",
+    "clanName": "",
+    "oldLevel": 5,
+    "newLevel": 6
+  },
+  {
+    "id": "deff9d00-fdc0-4d40-89cd-944a328afa0a",
+    "syncId": "2026-12-29T00:19:15.516Z",
+    "createdAt": "2026-12-29T00:19:15.516Z",
+    "scope": "personal-smiles",
+    "type": "personal_smile_added",
+    "characterId": "22733",
+    "characterName": "Bukashka",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=22733",
+    "amount": 2,
+    "oldCount": 20,
+    "newCount": 22,
+    "addedSmiles": [
+      "https://dm-game.com/layout/all/smiles/prv_bukashka22.gif",
+      "https://dm-game.com/layout/all/smiles/prv_bukashka23.gif"
+    ]
+  },
+  {
     "id": "da4465b2-f1ac-403d-8f6e-9c4a3b40eb3f",
     "syncId": "2026-12-28T11:19:25.636Z",
     "createdAt": "2026-12-28T11:19:25.636Z",
