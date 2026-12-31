@@ -5,6 +5,12 @@
 };
 
 export const GIFTS: Gift[] = [
+  { title: "Новогодний подарочек", file: "/gifts/wolfchen-ny-gifts.gif" },  
+  { title: "Новогодний подарочек", file: "/gifts/weihnachtswolf.gif" }, 
+  { title: "Новогодний подарочек", file: "/gifts/wolfchen-ny-gifts-1.gif" }, 
+  { title: "Волк с Розочкой Подарок", file: "/gifts/wolf-rose.gif" },
+  { title: "Улыбчивый Волк Подарок", file: "/gifts/wolf-1.gif" },
+  { title: "Нарисованный Волк Подарок", file: "/gifts/wolf-blue.gif" },
   { title: "Ауф! Подарок", file: "/gifts/auf.gif" },
   { title: "Волчара Подарок", file: "/gifts/wolf.gif" },
   { title: "Волк-одиночка Подарок", file: "/gifts/lone-wolf.gif" },
@@ -30,10 +36,7 @@ export const GIFTS: Gift[] = [
   { title: "Кофе Волчонок 3 Подарок", file: "/gifts/coffee2.gif", personal: true },
   { title: "Кофе Томми 4 Подарок", file: "/gifts/coffee-tommy.gif", personal: true },
   { title: "Auf23 Подарок", file: "/gifts/auf23gift.gif" },
-  { title: "Нарисованный Волк Подарок", file: "/gifts/wolf-blue.gif" },
-  { title: "Волк с Розочкой Подарок", file: "/gifts/wolf-rose.gif" },
   { title: "Волчонок и Луна Подарок", file: "/gifts/wolf-2.gif" },
-  { title: "Улыбчивый Волк Подарок", file: "/gifts/wolf-1.gif" },
   { title: "Волк и Кофе Подарок", file: "/gifts/wolf-caffee.gif" },
 
   { title: "Обнимашки Подарок", file: "/gifts/hug.gif" },
