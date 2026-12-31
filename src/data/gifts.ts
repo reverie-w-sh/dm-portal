@@ -11,6 +11,8 @@ export const GIFTS: Gift[] = [
   { title: "Новогодний подарочек 4", file: "/gifts/1-new-year.gif" },
   { title: "Новогодний подарочек 5", file: "/gifts/christmas-tree.gif" },
   { title: "Новогодний подарочек 6", file: "/gifts/green-heart.gif" },
+  { title: "Новогодний подарочек 16", file: "/gifts/novyi-god.gif" },
+  { title: "Новогодний подарочек 17", file: "/gifts/5-minut.gif" },
   { title: "Новогодний подарочек 7", file: "/gifts/cat-love-heart.gif" },
   { title: "Новогодний подарочек 8", file: "/gifts/ded-moroz-door.gif" },
   { title: "Новогодний подарочек 9", file: "/gifts/ded-moroz-new-year.gif" },
