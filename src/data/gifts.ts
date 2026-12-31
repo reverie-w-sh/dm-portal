@@ -5,9 +5,22 @@
 };
 
 export const GIFTS: Gift[] = [
-  { title: "Новогодний подарочек", file: "/gifts/wolfchen-ny-gifts.gif" },  
-  { title: "Новогодний подарочек", file: "/gifts/weihnachtswolf.gif" }, 
-  { title: "Новогодний подарочек", file: "/gifts/wolfchen-ny-gifts-1.gif" }, 
+  { title: "Новогодний подарочек 1", file: "/gifts/wolfchen-ny-gifts.gif" },  
+  { title: "Новогодний подарочек 2", file: "/gifts/weihnachtswolf.gif" }, 
+  { title: "Новогодний подарочек 3", file: "/gifts/wolfchen-ny-gifts-1.gif" }, 
+  { title: "Новогодний подарочек 4", file: "/gifts/1-new-year.gif" },
+  { title: "Новогодний подарочек 5", file: "/gifts/christmas-tree.gif" },
+  { title: "Новогодний подарочек 6", file: "/gifts/green-heart.gif" },
+  { title: "Новогодний подарочек 7", file: "/gifts/cat-love-heart.gif" },
+  { title: "Новогодний подарочек 8", file: "/gifts/ded-moroz-door.gif" },
+  { title: "Новогодний подарочек 9", file: "/gifts/ded-moroz-new-year.gif" },
+  { title: "Новогодний подарочек 10", file: "/gifts/happy-2027.gif" },
+  { title: "Новогодний подарочек 11", file: "/gifts/kotiki-gift.gif" },
+  { title: "Новогодний подарочек 12", file: "/gifts/kotiki-gift-2.gif" },
+  { title: "Новогодний подарочек 13", file: "/gifts/moon-cat.gif" },
+  { title: "Новогодний подарочек 14", file: "/gifts/star-new-year.gif" },
+  { title: "Новогодний подарочек 15", file: "/gifts/venok-kotik.gif" },
+
   { title: "Волк с Розочкой Подарок", file: "/gifts/wolf-rose.gif" },
   { title: "Улыбчивый Волк Подарок", file: "/gifts/wolf-1.gif" },
   { title: "Нарисованный Волк Подарок", file: "/gifts/wolf-blue.gif" },
