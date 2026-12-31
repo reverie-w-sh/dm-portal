@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-31T10:40:49.306Z",
+  "createdAt": "2026-12-31T21:34:16.010Z",
   "players": [
     {
       "cuid": "7939",
@@ -37071,7 +37071,14 @@
       "marriageKnown": true,
       "marriagePartner": "",
       "marriageSince": "",
-      "achievements": []
+      "achievements": [
+        {
+          "id": "/layout/all/subject/achievement/2/collector.gif",
+          "name": "Мастер собиратель",
+          "imageUrl": "https://dm-game.com/layout/all/subject/achievement/2/collector.gif",
+          "category": "profession"
+        }
+      ]
     }
   ],
   "clans": [
@@ -37689,7 +37696,7 @@
         "Плащ из Травы(Мд)(+15)",
         "Пояс из Травы(Мд)",
         "Сапоги из Травы(Зч)(+6 силы)",
-        "Топор из Травы(Мд)(+10)",
+        "Топор из Травы(Мд)",
         "Шлем из Травы(Зч)(+4 брони)"
       ]
     },
