@@ -1,5 +1,19 @@
 [
   {
+    "id": "160fa0be-71fd-423f-85dc-d6b952b5bf0a",
+    "syncId": "2027-01-02T10:19:39.655Z",
+    "createdAt": "2027-01-02T10:19:39.655Z",
+    "scope": "clans",
+    "type": "player_level_up",
+    "characterId": "12846",
+    "characterName": "Гарпий",
+    "profileUrl": "https://dm-game.com/index.php?file=infouser&cuid=12846",
+    "clanId": "247",
+    "clanName": "Гладиаторы",
+    "oldLevel": 10,
+    "newLevel": 11
+  },
+  {
     "id": "c4072087-fcc7-461e-80e2-e2c3d70b7838",
     "syncId": "2026-12-31T21:34:16.010Z",
     "createdAt": "2026-12-31T21:34:16.010Z",
